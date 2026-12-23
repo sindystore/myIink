@@ -1,0 +1,4922 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>SNI sindy MyLink | สร้างเว็บไซต์รวมลิงก์ฟรี</title>
+
+<meta name="description" content="สร้างเว็บไซต์รวมลิงก์โปรไฟล์ฟรีกับ SNI sindy MyLink รวมทุกโซเชียล ร้านค้า และคอนเทนต์ไว้ในลิงก์เดียว แต่งธีมพาสเทลสวย ๆ ดูสถิติและแชร์ได้ทันที ไม่ต้องเขียนโค้ด">
+<meta name="keywords" content="SNI sindy, MyLink, Link in Bio, รวมลิงก์, สร้างเว็บไซต์ฟรี, เว็บโปรไฟล์">
+<meta property="og:title" content="SNI sindy MyLink — ทุกตัวตนในลิงก์เดียว">
+<meta property="og:description" content="สร้าง Link in Bio ฟรี แต่งธีมได้ตามใจ รองรับมือถือ พร้อมสถิติการเข้าชม">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://s.imgz.io/2026/12/23/411FF5D4-78EF-4C62-9ACF-F3EEEC71E961979fe05dd673b29e.gif">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fdf2f8">
+
+<link rel="icon" href="https://s.imgz.io/2026/12/23/411FF5D4-78EF-4C62-9ACF-F3EEEC71E961979fe05dd673b29e.gif">
+
+<script>
+window.oauthReturn = null;
+
+if (location.pathname === '/oauth-callback') {
+  window.oauthReturn = Object.fromEntries(
+    new URLSearchParams(location.search)
+  );
+
+  history.replaceState({},'', '/oauth-callback');
+}
+
+try {
+  document.documentElement.dataset.mode =
+    localStorage.getItem('sni-mode') || 'light';
+} catch(e) {}
+</script>
+
+<!-- Tailwind CSS: compiled utilities -->
+<style>
+/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+
+@layer theme, base, components, utilities;
+
+@layer theme {
+  :root {
+    --spacing: .25rem;
+    --color-red-500: #ef4444;
+    --color-white: #fff;
+  }
+}
+
+@layer base {
+  *,::before,::after {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    border:0 solid;
+  }
+
+  html {
+    line-height:1.5;
+    -webkit-text-size-adjust:100%;
+    -webkit-tap-highlight-color:transparent;
+  }
+
+  h1,h2,h3,h4,h5,h6 {
+    font-size:inherit;
+    font-weight:inherit;
+  }
+
+  img,svg,video,canvas {
+    display:block;
+    vertical-align:middle;
+  }
+
+  img,video {
+    max-width:100%;
+    height:auto;
+  }
+
+  button,input,select,textarea {
+    font:inherit;
+    color:inherit;
+    background-color:transparent;
+  }
+
+  a {
+    color:inherit;
+    text-decoration:inherit;
+  }
+
+  textarea {resize:vertical}
+  [hidden] {display:none!important}
+}
+
+@layer utilities {
+  .absolute {position:absolute}
+  .right-0 {right:0}
+  .bottom-6 {bottom:1.5rem}
+  .mx-auto {margin-inline:auto}
+  .my-4 {margin-block:1rem}
+  .mt-2 {margin-top:.5rem}
+  .mt-3 {margin-top:.75rem}
+  .mt-4 {margin-top:1rem}
+  .mt-5 {margin-top:1.25rem}
+  .mt-6 {margin-top:1.5rem}
+  .mt-7 {margin-top:1.75rem}
+  .mb-2 {margin-bottom:.5rem}
+  .mb-3 {margin-bottom:.75rem}
+  .mb-4 {margin-bottom:1rem}
+  .mb-5 {margin-bottom:1.25rem}
+  .mb-6 {margin-bottom:1.5rem}
+  .flex {display:flex}
+  .grid {display:grid}
+  .hidden {display:none}
+  .table {display:table}
+  .h-10 {height:2.5rem}
+  .w-10 {width:2.5rem}
+  .w-fit {width:fit-content}
+  .w-full {width:100%}
+  .max-w-3xl {max-width:48rem}
+  .max-w-lg {max-width:32rem}
+  .min-w-0 {min-width:0}
+  .min-w-\[130px\] {min-width:130px}
+  .flex-1 {flex:1}
+  .grid-cols-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-cols-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flex-wrap {flex-wrap:wrap}
+  .place-items-center {place-items:center}
+  .items-center {align-items:center}
+  .justify-between {justify-content:space-between}
+  .justify-center {justify-content:center}
+  .justify-end {justify-content:flex-end}
+  .justify-start {justify-content:flex-start}
+  .gap-1 {gap:.25rem}
+  .gap-2 {gap:.5rem}
+  .gap-3 {gap:.75rem}
+  .gap-4 {gap:1rem}
+  .space-y-4 > :not(:last-child) {margin-bottom:1rem}
+  .truncate {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rounded-2xl {border-radius:1rem}
+  .rounded-full {border-radius:9999px}
+  .border {border-width:1px}
+  .border-t {border-top-width:1px}
+  .bg-white {background-color:#fff}
+  .p-3 {padding:.75rem}
+  .p-4 {padding:1rem}
+  .py-2 {padding-block:.5rem}
+  .pt-4 {padding-top:1rem}
+  .text-center {text-align:center}
+  .text-lg {font-size:1.125rem;line-height:1.75rem}
+  .text-xs {font-size:.75rem;line-height:1rem}
+  .font-bold {font-weight:700}
+  .break-all {word-break:break-all}
+  .text-red-500 {color:#ef4444}
+
+  @media(min-width:640px) {
+    .sm\:grid-cols-2 {
+      grid-template-columns:repeat(2,minmax(0,1fr))
+    }
+    .sm\:grid-cols-3 {
+      grid-template-columns:repeat(3,minmax(0,1fr))
+    }
+    .sm\:grid-cols-4 {
+      grid-template-columns:repeat(4,minmax(0,1fr))
+    }
+  }
+
+  @media(min-width:768px) {
+    .md\:block {display:block}
+  }
+
+  @media(min-width:1024px) {
+    .lg\:grid-cols-5 {
+      grid-template-columns:repeat(5,minmax(0,1fr))
+    }
+    .lg\:grid-cols-8 {
+      grid-template-columns:repeat(8,minmax(0,1fr))
+    }
+  }
+}
+</style>
+
+<script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#fff8fb;
+  --panel:#fff;
+  --ink:#362533;
+  --sub:#8b7182;
+  --line:#f1dce7;
+  --primary:#db2777;
+  --soft:#fce7f3;
+  --shadow:0 12px 40px #a62f6810;
+  --brandbg:none;
+}
+
+* {box-sizing:border-box}
+
+html {scroll-behavior:smooth}
+
+html[data-mode=dark] {
+  --bg:#1b141e;
+  --panel:#29202c;
+  --ink:#fceaf6;
+  --sub:#d0b6c8;
+  --line:#4c394b;
+  --soft:#48253d;
+  --shadow:0 12px 40px #0002;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Noto Sans Thai',sans-serif;
+  font-size:14px;
+  line-height:1.6;
+}
+
+button,input,select,textarea {font:inherit}
+
+button,a,input,select,textarea {
+  -webkit-tap-highlight-color:transparent;
+}
+
+button {cursor:pointer}
+button:disabled {opacity:.55;cursor:wait}
+a {color:inherit;text-decoration:none}
+
+svg.lucide {
+  width:18px;
+  height:18px;
+  flex-shrink:0;
+}
+
+h1,h2,h3,p {margin:0}
+
+h1 {
+  font-size:clamp(32px,5vw,68px);
+  font-weight:800;
+  line-height:1.12;
+  letter-spacing:-.045em;
+}
+
+h2 {
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:-.025em;
+}
+
+h3 {font-size:16px;font-weight:700}
+
+.muted {color:var(--sub)}
+
+.wrap {
+  max-width:1180px;
+  margin:auto;
+  padding:0 24px;
+}
+
+.card {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:1px solid transparent;
+  border-radius:14px;
+  padding:11px 16px;
+  background:var(--soft);
+  color:var(--primary);
+  font-weight:700;
+  transition:transform .18s,filter .18s,background .18s;
+  white-space:nowrap;
+}
+
+.btn:hover {
+  transform:translateY(-2px);
+  filter:brightness(.98);
+}
+
+.btn:active {transform:scale(.98)}
+
+.btn.primary {
+  background:var(--primary);
+  color:white;
+  box-shadow:0 6px 16px #db27772c;
+}
+
+.btn.ghost {
+  background:transparent;
+  border-color:var(--line);
+  color:var(--ink);
+}
+
+.btn.danger {background:#fee2e2;color:#b91c1c}
+.btn.small {padding:8px 11px;font-size:12px}
+
+.field {display:grid;gap:5px;margin:10px 0}
+
+.field>span {
+  font-size:12px;
+  color:var(--sub);
+  font-weight:700;
+}
+
+input:not([type=checkbox]):not([type=color]):not([type=range]),
+select,textarea {
+  width:100%;
+  padding:11px 12px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--bg);
+  color:var(--ink);
+  outline:none;
+  min-width:0;
+}
+
+input:focus,textarea:focus,select:focus {
+  border-color:var(--primary)!important;
+  box-shadow:0 0 0 3px #db27771a;
+}
+
+textarea {resize:vertical;min-height:80px}
+
+input[type=color] {
+  width:100%;
+  height:42px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--panel);
+}
+
+input[type=checkbox],input[type=range] {
+  accent-color:var(--primary);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:800;
+  font-size:19px;
+  letter-spacing:-.04em;
+}
+
+.brand img {
+  width:44px;
+  height:44px;
+  object-fit:cover;
+  border-radius:14px;
+}
+
+.nav {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:var(--panel);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(14px);
+}
+
+.navin {
+  min-height:72px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+
+.hero {
+  position:relative;
+  overflow:hidden;
+  padding:70px 0 60px;
+  background:radial-gradient(
+    ellipse at 95% 10%,
+    #f9a8d466,transparent 55%
+  );
+}
+
+.hero:before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:var(--brandbg);
+  background-size:cover;
+  background-position:center;
+  opacity:.10;
+  pointer-events:none;
+}
+
+.hero>.wrap {position:relative}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:var(--soft);
+  color:var(--primary);
+  border-radius:99px;
+  padding:7px 13px;
+  font-weight:700;
+  font-size:12px;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:56px;
+  align-items:center;
+}
+
+.hero-art {
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.phone {
+  width:290px;
+  border:7px solid var(--panel);
+  border-radius:38px;
+  overflow:hidden;
+  box-shadow:0 24px 65px #ad548c35;
+  min-height:460px;
+  background:#ffe4ef;
+  position:relative;
+}
+
+.phone:before {
+  content:'';
+  display:block;
+  width:58px;
+  height:5px;
+  border-radius:10px;
+  background:#ac719b50;
+  position:absolute;
+  top:10px;
+  left:calc(50% - 29px);
+  z-index:2;
+}
+
+.section {padding:54px 0}
+
+.theme-card {
+  border:1px solid var(--line);
+  border-radius:17px;
+  overflow:hidden;
+  background:var(--panel);
+  text-align:left;
+  transition:transform .18s,border .18s;
+  min-width:0;
+}
+
+.theme-card:hover,.theme-card.selected {
+  border-color:var(--primary);
+  transform:translateY(-2px);
+}
+
+.theme-mini {
+  height:125px;
+  display:grid;
+  place-content:center;
+  gap:8px;
+  padding:12px;
+}
+
+.mini-avatar {
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  margin:auto;
+  background:currentColor;
+  opacity:.23;
+}
+
+.mini-link {
+  width:92px;
+  height:14px;
+  border:1px solid currentColor;
+  opacity:.75;
+  border-radius:8px;
+}
+
+.theme-name {
+  padding:10px;
+  font-weight:700;
+  font-size:12px;
+}
+
+.stat {display:grid;gap:6px}
+
+.stat strong {
+  font-size:30px;
+  font-weight:800;
+  line-height:1.15;
+}
+
+.stat .stat-icon {
+  background:var(--soft);
+  color:var(--primary);
+  width:38px;
+  height:38px;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+}
+
+.layout {
+  display:grid;
+  grid-template-columns:218px minmax(0,1fr);
+  gap:24px;
+  padding-top:24px;
+  padding-bottom:36px;
+}
+
+.sidebar {
+  position:sticky;
+  top:94px;
+  align-self:start;
+  display:grid;
+  gap:7px;
+}
+
+.side {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-align:left;
+  padding:12px;
+  border-radius:12px;
+  color:var(--sub);
+  font-weight:600;
+  background:transparent;
+}
+
+.side.active,.side:hover {
+  background:var(--soft);
+  color:var(--primary);
+}
+
+.page-row {
+  display:flex;
+  gap:14px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.page-badge {
+  width:48px;
+  height:48px;
+  background:var(--soft);
+  color:var(--primary);
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+}
+
+.chip {
+  display:inline-flex;
+  border-radius:99px;
+  padding:4px 9px;
+  font-size:11px;
+  background:var(--soft);
+  color:var(--primary);
+  font-weight:700;
+}
+
+.editor-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 330px;
+  gap:20px;
+  align-items:start;
+}
+
+.preview-sticky {position:sticky;top:94px}
+
+.preview-shell {
+  border:6px solid var(--line);
+  border-radius:32px;
+  overflow:hidden;
+  min-height:440px;
+  max-height:70vh;
+  overflow-y:auto;
+}
+
+.preview-shell.desktop {border-radius:12px}
+
+.profile {
+  min-height:100%;
+  padding:44px 18px 24px;
+  position:relative;
+  isolation:isolate;
+  background-size:cover;
+  background-position:center;
+  background-attachment:scroll;
+  overflow:hidden;
+}
+
+.profile-inner {max-width:620px;margin:auto}
+
+.cover {
+  width:100%;
+  height:125px;
+  object-fit:cover;
+  border-radius:20px;
+  margin-bottom:18px;
+}
+
+.avatar {
+  width:84px;
+  height:84px;
+  object-fit:cover;
+  border-radius:50%;
+  border:3px solid #ffffffb0;
+  box-shadow:0 5px 20px #0001;
+}
+
+.profile-title {
+  font-size:26px;
+  line-height:1.25;
+  font-weight:800;
+  overflow-wrap:anywhere;
+}
+
+.profile-bio {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  opacity:.86;
+}
+
+.bio-link {
+  display:flex;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:12px 15px;
+  text-align:center;
+  overflow-wrap:anywhere;
+  font-weight:700;
+  border:1px solid transparent;
+  transition:transform .15s;
+}
+
+.bio-link:hover {transform:translateY(-2px)}
+
+.link-grid {
+  display:grid;
+  gap:11px;
+  margin-top:24px;
+}
+
+.link-grid.bento {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.link-grid.bento .bio-link:first-child {
+  grid-column:span 2;
+}
+
+.public-screen {
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+}
+
+.public-screen .profile {
+  flex:1;
+  min-height:100dvh;
+  padding-top:52px;
+}
+
+.public-screen .cover {height:190px}
+
+.social {
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap;
+  margin-top:14px;
+}
+
+.social a,.social button {
+  width:38px;
+  height:38px;
+  display:grid;
+  place-items:center;
+  border:1px solid currentColor;
+  border-radius:50%;
+  background:transparent;
+}
+
+.profile-footer {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:38px;
+  font-size:11px;
+  opacity:.7;
+}
+
+.dialog {
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:#28132366;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  backdrop-filter:blur(4px);
+}
+
+.dialog .card {
+  width:min(100%,550px);
+  max-height:90dvh;
+  overflow:auto;
+  animation:pop .2s ease;
+}
+
+.dialog.wide .card {width:min(100%,780px)}
+
+@keyframes pop {
+  from {opacity:0;transform:scale(.97) translateY(5px)}
+  to {opacity:1;transform:none}
+}
+
+#toast {
+  position:fixed;
+  bottom:22px;
+  right:20px;
+  z-index:150;
+  display:grid;
+  gap:8px;
+  max-width:calc(100vw - 40px);
+}
+
+.toast {
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:13px 18px;
+  border-radius:15px;
+  box-shadow:0 10px 30px #0002;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  animation:pop .2s;
+}
+
+.spin {
+  width:24px;
+  height:24px;
+  border:3px solid var(--line);
+  border-top-color:var(--primary);
+  border-radius:50%;
+  animation:spin .7s linear infinite;
+}
+
+@keyframes spin {to{transform:rotate(360deg)}}
+
+.loading {
+  padding:70px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  color:var(--sub);
+}
+
+.tabbar {
+  display:flex;
+  gap:8px;
+  overflow:auto;
+  padding-bottom:8px;
+}
+
+.tabbar .active {
+  background:var(--primary);
+  color:white;
+}
+
+.link-edit {
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:13px;
+  margin-bottom:12px;
+  background:var(--panel);
+}
+
+.link-edit.drag {opacity:.5}
+
+.thumb {
+  width:62px;
+  height:62px;
+  object-fit:cover;
+  border-radius:12px;
+  background:var(--soft);
+  display:grid;
+  place-items:center;
+}
+
+.image-row {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:12px 0;
+  flex-wrap:wrap;
+}
+
+.table-wrap {overflow-x:auto}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  text-align:left;
+  white-space:nowrap;
+}
+
+th,td {
+  padding:11px;
+  border-bottom:1px solid var(--line);
+}
+
+th {font-size:12px;color:var(--sub)}
+
+.barplot {
+  display:flex;
+  align-items:flex-end;
+  gap:8px;
+  height:170px;
+  overflow-x:auto;
+  padding:12px 0;
+}
+
+.bar-group {
+  min-width:30px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  align-items:center;
+  height:100%;
+  gap:5px;
+}
+
+.bars {
+  height:125px;
+  display:flex;
+  align-items:flex-end;
+  gap:2px;
+  width:100%;
+  justify-content:center;
+}
+
+.bar {
+  width:40%;
+  max-width:22px;
+  border-radius:5px 5px 0 0;
+  background:var(--primary);
+}
+
+.bar.click {background:#a78bfa}
+
+.bar-label {
+  font-size:9px;
+  color:var(--sub);
+  white-space:nowrap;
+}
+
+.empty {
+  text-align:center;
+  padding:38px 15px;
+  color:var(--sub);
+}
+
+.empty svg {
+  margin:0 auto 12px;
+  width:32px;
+  height:32px;
+}
+
+.footer {
+  padding:28px 0;
+  border-top:1px solid var(--line);
+  color:var(--sub);
+}
+
+details {
+  border-bottom:1px solid var(--line);
+  padding:13px 0;
+}
+
+summary {cursor:pointer;font-weight:700}
+
+.mobile-only {display:none}
+
+.skeleton {
+  height:14px;
+  border-radius:10px;
+  background:var(--line);
+  animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse {50%{opacity:.4}}
+
+@media(max-width:900px) {
+  .layout {grid-template-columns:1fr;gap:12px}
+  .sidebar {
+    position:static;
+    display:flex;
+    overflow:auto;
+    white-space:nowrap;
+  }
+  .side {flex-shrink:0}
+  .editor-grid {grid-template-columns:1fr}
+  .preview-sticky {position:static}
+  .preview-shell {
+    max-height:600px;
+    max-width:460px;
+    margin:auto;
+  }
+  .preview-shell.desktop {max-width:none}
+  .hero-grid {gap:24px}
+  .wrap {padding:0 16px}
+}
+
+@media(max-width:620px) {
+  .hero-grid {grid-template-columns:1fr;gap:34px}
+  .hero {padding:40px 0}
+  .navin {min-height:64px}
+  .brand {font-size:15px}
+  .brand img {width:36px;height:36px}
+  .btn {padding:10px 12px;font-size:12px}
+  .card {padding:15px;border-radius:19px}
+  .section {padding:35px 0}
+  .mobile-only {display:inline-flex}
+  .hide-mobile {display:none}
+  .stat strong {font-size:22px}
+  .page-row {gap:9px}
+  .public-screen .cover {height:140px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*:before,*:after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="app">
+  <div class="loading">
+    <span class="spin"></span>
+    กำลังโหลด MyLink...
+  </div>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+
+/* ========================================
+   CONFIGURATION
+======================================== */
+
+// เปลี่ยนเป็น GAS Web App URL ของร้าน
+const API_URL = 'https://script.google.com/macros/s/AKfycbyVP10oJkbmkxn8dPpQE2SR3JM7RYR0LS2-QB0K7pbmcIdy1iSIzkIlvsHWfZWoAU2EhQ/exec';
+
+const BRAND = {
+  name:'SNI sindy MyLink',
+  logo:'https://s.imgz.io/2026/12/23/411FF5D4-78EF-4C62-9ACF-F3EEEC71E961979fe05dd673b29e.gif',
+  background:'https://s.imgz.io/2026/12/23/EBB4916F-CC53-4402-8220-0B94F35F9E1A19719b3c7696d244.gif',
+  primary:'#db2777',
+  headline:'ทุกตัวตนของคุณ ในลิงก์เดียว',
+  maxPages:5,
+  maxLinks:40
+};
+
+const ICONS = [
+  'link','instagram','facebook','youtube',
+  'music-2','message-circle','at-sign','globe',
+  'shopping-bag','mail','star','heart',
+  'phone','external-link'
+];
+
+const A = document.getElementById('app');
+const M = document.getElementById('modal-root');
+
+const S = {
+  config:{settings:BRAND,themes:[]},
+  token:sessionStorage.getItem('sni-session') || '',
+  user:null,
+  dash:null,
+  edit:null,
+  tab:'profile',
+  admin:null,
+  adminTab:'users',
+  route:0,
+  dirty:false,
+  preview:'mobile',
+  mode:document.documentElement.dataset.mode || 'light'
+};
+
+/* ========================================
+   UI HELPERS
+======================================== */
+
+const esc = v => String(v ?? '').replace(
+  /[&<>"']/g,
+  c => ({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  }[c])
+);
+
+const icon = n =>
+  `<i data-lucide="${esc(n)}" aria-hidden="true"></i>`;
+
+const btn = (text,action,ico='',cls='') => `
+  <button
+    type="button"
+    class="btn ${cls}"
+    data-action="${esc(action)}"
+    ${!text ? `aria-label="${esc(ico||action)}"
+    title="${esc(ico||action)}"` : ''}
+  >
+    ${ico ? icon(ico) : ''}
+    ${esc(text)}
+  </button>
+`;
+
+const field = (title,html) => `
+  <label class="field">
+    <span>${esc(title)}</span>
+    ${html}
+  </label>
+`;
+
+const inp = (id,v='',type='text',extra='') => `
+  <input
+    id="${id}"
+    type="${type}"
+    value="${esc(v)}"
+    ${extra}
+  >
+`;
+
+const opts = (arr,val) => arr.map(x => `
+  <option
+    value="${esc(Array.isArray(x)?x[0]:x)}"
+    ${(Array.isArray(x)?x[0]:x)===val?'selected':''}
+  >
+    ${esc(Array.isArray(x)?x[1]:x)}
+  </option>
+`).join('');
+
+const select = (id,arr,val,extra='') => `
+  <select id="${id}" ${extra}>
+    ${opts(arr,val)}
+  </select>
+`;
+
+const check = (id,on,txt) => `
+  <label class="flex items-center gap-2 py-2">
+    <input type="checkbox" id="${id}" ${on?'checked':''}>
+    ${esc(txt)}
+  </label>
+`;
+
+const val = id =>
+  document.getElementById(id)?.value ?? '';
+
+const checked = id =>
+  !!document.getElementById(id)?.checked;
+
+const number = n =>
+  Number(n||0).toLocaleString('th-TH');
+
+const urlFor = u =>
+  location.origin+'/'+encodeURIComponent(u);
+
+function safeUrl(v) {
+  try {
+    const u = new URL(v);
+
+    return ['https:','http:'].includes(u.protocol)
+      && !u.username && !u.password
+      ? u.href : '';
+  } catch {
+    return '';
+  }
+}
+
+function safeImage(v) {
+  return /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v||'')
+    ? v : safeUrl(v);
+}
+
+function color(v,d='#ffffff') {
+  return /^#[a-f0-9]{6}$/i.test(v||'') ? v : d;
+}
+
+function icons() {
+  window.lucide?.createIcons();
+}
+
+window.addEventListener('load',icons);
+
+function toast(msg,bad=false) {
+  const el = document.createElement('div');
+
+  el.className = 'toast';
+  el.innerHTML =
+    icon(bad?'alert-circle':'check-circle-2') +
+    `<span>${esc(msg)}</span>`;
+
+  document.getElementById('toast').append(el);
+
+  icons();
+  setTimeout(()=>el.remove(),4200);
+}
+
+function loading(text='กำลังโหลด...') {
+  return `
+    <div class="loading">
+      <span class="spin"></span>
+      ${esc(text)}
+    </div>
+  `;
+}
+
+function empty(text) {
+  return `
+    <div class="empty">
+      ${icon('inbox')}
+      <p>${esc(text)}</p>
+    </div>
+  `;
+}
+
+/* ========================================
+   API CONNECTION
+======================================== */
+
+async function api(action,payload={},auth=true) {
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(API_URL)) {
+    throw Error('กรุณาตั้งค่า API_URL ใน index.html ให้เป็น URL /exec');
+  }
+
+  const ctl = new AbortController();
+  const timer = setTimeout(()=>ctl.abort(),35000);
+
+  try {
+    const r = await fetch(API_URL,{
+      method:'POST',
+      headers:{
+        'Content-Type':'text/plain;charset=UTF-8'
+      },
+      body:JSON.stringify({
+        action,
+        ...payload,
+        ...(auth?{token:S.token}:{})
+      }),
+      redirect:'follow',
+      credentials:'omit',
+      signal:ctl.signal
+    });
+
+    if (!r.ok) throw Error('HTTP '+r.status);
+
+    const j = await r.json();
+
+    if (!j.ok) {
+      const e = Error(j.message || 'API error');
+      e.code = j.code;
+
+      if (auth && j.code === 'AUTH') {
+        sessionStorage.removeItem('sni-session');
+        S.token = '';
+        S.user = null;
+      }
+
+      throw e;
+    }
+
+    return j.data;
+
+  } catch(e) {
+    if (e.name === 'AbortError') {
+      throw Error('การเชื่อมต่อใช้เวลานานเกินไป');
+    }
+
+    if (e instanceof TypeError) {
+      throw Error('เชื่อมต่อ GAS ไม่สำเร็จ ตรวจสอบ Web App และ CORS');
+    }
+
+    throw e;
+
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function setConfig(c) {
+  S.config = c;
+  const s = c.settings;
+
+  document.documentElement.style.setProperty(
+    '--primary',color(s.primary,'#db2777')
+  );
+
+  const bg = safeUrl(s.background);
+
+  document.documentElement.style.setProperty(
+    '--brandbg',
+    bg ? `url("${bg.replace(/["\\]/g,'')}")` : 'none'
+  );
+
+  document.title = s.name+' | สร้างเว็บไซต์รวมลิงก์ฟรี';
+}
+
+/* ========================================
+   NAVIGATION & MODAL
+======================================== */
+
+function brand() {
+  const s = S.config.settings;
+
+  return `
+    <a class="brand" href="/" data-nav="/">
+      <img
+        src="${esc(safeUrl(s.logo)||safeUrl(BRAND.logo))}"
+        alt=""
+        width="44"
+        height="44"
+      >
+      ${esc(s.name)}
+    </a>
+  `;
+}
+
+function nav() {
+  return `
+    <header class="nav">
+      <div class="wrap navin">
+        ${brand()}
+        <div class="flex items-center gap-2">
+          ${btn('','mode',S.mode==='dark'?'sun':'moon','ghost')}
+          ${S.user
+            ? btn('Dashboard','dashboard','layout-dashboard','primary')
+            : btn('เข้าสู่ระบบ','login','log-in','primary')
+          }
+        </div>
+      </div>
+    </header>
+  `;
+}
+
+function footer() {
+  return `
+    <footer class="footer">
+      <div class="wrap flex flex-wrap justify-between gap-4">
+        <span>
+          © ${new Date().getFullYear()}
+          ${esc(S.config.settings.name)} · Link in Bio Builder
+        </span>
+
+        <div class="flex gap-4">
+          <a href="/privacy" data-nav="/privacy">
+            นโยบายความเป็นส่วนตัว
+          </a>
+          <a href="/terms" data-nav="/terms">
+            ข้อกำหนด
+          </a>
+          ${safeUrl(S.config.settings.contact)?`
+            <a
+              href="${esc(safeUrl(S.config.settings.contact))}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >ติดต่อ</a>
+          `:''}
+        </div>
+      </div>
+    </footer>
+  `;
+}
+
+function show(html) {
+  A.innerHTML = html;
+  icons();
+}
+
+function modal(title,body,wide=false) {
+  M.innerHTML = `
+    <div
+      class="dialog ${wide?'wide':''}"
+      role="dialog"
+      aria-modal="true"
+      aria-label="${esc(title)}"
+    >
+      <div class="card">
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <h2>${esc(title)}</h2>
+          ${btn('','close','x','ghost small')}
+        </div>
+        ${body}
+      </div>
+    </div>
+  `;
+
+  icons();
+  M.querySelector('button')?.focus();
+}
+
+function closeModal() {
+  M.innerHTML = '';
+
+  if (S.confirm) {
+    S.confirm(false);
+    S.confirm = null;
+  }
+}
+
+function confirmDialog(title,text) {
+  return new Promise(resolve => {
+    S.confirm = resolve;
+
+    modal(title,`
+      <p class="muted mb-5">${esc(text)}</p>
+      <div class="flex justify-end gap-2">
+        ${btn('ยกเลิก','close','','ghost')}
+        ${btn('ยืนยัน','confirm','check','danger')}
+      </div>
+    `);
+  });
+}
+
+async function copy(s) {
+  try {
+    await navigator.clipboard.writeText(s);
+    toast('คัดลอกแล้ว');
+  } catch {
+    modal('คัดลอก URL',
+      inp('copy-text',s,'text','readonly')
+    );
+
+    document.getElementById('copy-text').select();
+  }
+}
+
+async function share(s) {
+  if (navigator.share) {
+    try {
+      await navigator.share({url:s,title:'MyLink'});
+      return;
+    } catch(e) {
+      if (e.name === 'AbortError') return;
+    }
+  }
+
+  await copy(s);
+}
+
+function qr(s) {
+  modal('QR Code เว็บไซต์',`
+    <div id="qrcode" class="mx-auto bg-white p-4 rounded-2xl w-fit"></div>
+    <p class="text-center muted mt-3 break-all">${esc(s)}</p>
+    <div class="mt-4 text-center">
+      ${btn('บันทึก QR Code','qr-download','download','primary')}
+    </div>
+  `);
+
+  if (!window.QRCode) {
+    toast('โหลดไลบรารี QR ไม่สำเร็จ',true);
+    return;
+  }
+
+  new QRCode(document.getElementById('qrcode'),{
+    text:s,
+    width:220,
+    height:220,
+    correctLevel:QRCode.CorrectLevel.M
+  });
+}
+
+/* ========================================
+   THEME & PUBLIC PROFILE RENDERER
+======================================== */
+
+function themeCards(themes,selected='',action='theme') {
+  return themes.map(t => {
+    const d = t.design || {};
+
+    return `
+      <button
+        type="button"
+        class="theme-card ${t.id===selected?'selected':''}"
+        data-action="${action}:${esc(t.id)}"
+      >
+        <div
+          class="theme-mini"
+          style="background:${color(d.bg)};color:${color(d.text,'#333333')}"
+        >
+          <div class="mini-avatar"></div>
+          ${[1,2,3].map(()=>`
+            <div class="mini-link"
+              style="background:${color(d.button)}"></div>
+          `).join('')}
+        </div>
+        <div class="theme-name">${esc(t.name)}</div>
+      </button>
+    `;
+  }).join('');
+}
+
+// ตัวอย่างสำหรับ Landing Page เท่านั้น
+// ไม่ใช่ข้อมูลสมาชิกหรือฐานข้อมูลจำลอง
+const DEMO = {
+  name:'SNI Studio',
+  bio:'รวมทุกช่องทางที่คุณรัก\nDesign your little corner of the internet',
+  showProfile:true,
+  socials:[],
+  design:{
+    bg:'#ffe4ef',
+    text:'#672a49',
+    button:'#ffffff',
+    buttonText:'#672a49',
+    radius:22,
+    shadow:true,
+    position:'center',
+    layout:'list',
+    style:'solid'
+  },
+  links:[
+    {title:'Instagram',icon:'instagram',enabled:true},
+    {title:'Our shop',icon:'shopping-bag',enabled:true},
+    {title:'Contact us',icon:'message-circle',enabled:true}
+  ],
+  imageData:{avatar:BRAND.logo}
+};
+
+function profile(p,mode='preview') {
+  const d = p.design || {};
+  const im = p.imageData || {};
+
+  const bg = color(d.bg,'#ffe4ef');
+  const tx = color(d.text,'#672a49');
+  const bu = color(d.button);
+  const bt = color(d.buttonText,tx);
+
+  const radius = Math.min(
+    40,Math.max(0,Number(d.radius)||0)
+  );
+
+  const font = [
+    'Noto Sans Thai','Sarabun','system-ui',
+    'Georgia','monospace'
+  ].includes(d.font) ? d.font : 'Noto Sans Thai';
+
+  const background = safeImage(im.background);
+
+  const bgStyle = background
+    ? `background-image:url('${background.replace(/['"\\]/g,'')}')`
+    : d.style==='gradient'
+      ? `background-image:linear-gradient(145deg,${bg},${bu})`
+      : '';
+
+  const left = d.position==='left';
+  const avatar = safeImage(im.avatar);
+  const cover = safeImage(im.cover);
+  const publicMode = mode==='public';
+
+  const links = (p.links||[]).filter(
+    l=>l.enabled!==false
+  );
+
+  return `
+    <div class="profile"
+      style="background-color:${bg};color:${tx};font-family:'${font}',sans-serif;${bgStyle}"
+    >
+      <div class="profile-inner"
+        style="text-align:${left?'left':'center'}"
+      >
+        ${cover?`
+          <img class="cover" src="${esc(cover)}"
+            alt="ภาพหน้าปก" decoding="async">
+        `:''}
+
+        ${p.showProfile!==false?`
+          <div class="flex ${left?'justify-start':'justify-center'} mb-4">
+            ${avatar?`
+              <img class="avatar" src="${esc(avatar)}"
+                alt="รูปโปรไฟล์" decoding="async">
+            `:`
+              <div class="avatar grid place-items-center"
+                style="background:${bu}">
+                ${icon('user-round')}
+              </div>
+            `}
+          </div>
+
+          <h1 class="profile-title">${esc(p.name)}</h1>
+          <p class="profile-bio mt-2">${esc(p.bio)}</p>
+        `:''}
+
+        <div class="social ${left?'justify-start':'justify-center'}">
+          ${(p.socials||[]).filter(
+            l=>safeUrl(l.url)
+          ).map(l=>publicMode?`
+            <a href="${esc(safeUrl(l.url))}"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="${esc(l.icon)}"
+            >
+              ${icon(ICONS.includes(l.icon)?l.icon:'globe')}
+            </a>
+          `:`
+            <button type="button" tabindex="-1">
+              ${icon(ICONS.includes(l.icon)?l.icon:'globe')}
+            </button>
+          `).join('')}
+        </div>
+
+        <div class="link-grid ${d.layout==='bento'?'bento':''}">
+          ${links.map(l=>{
+            const u = safeUrl(l.url);
+            const c = color(l.color,bu);
+
+            const st = `
+              background:${d.style==='outline'?'transparent':c};
+              color:${d.style==='outline'?tx:bt};
+              border-color:${d.style==='outline'?tx:'transparent'};
+              border-radius:${radius}px;
+              ${d.shadow?'box-shadow:0 5px 14px #00000013;':''}
+            `;
+
+            const content =
+              icon(ICONS.includes(l.icon)?l.icon:'link')+
+              `<span>${esc(l.title||'ชื่อปุ่มลิงก์')}</span>`;
+
+            return publicMode && u ? `
+              <a class="bio-link"
+                style="${st}"
+                href="${esc(u)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-track="${esc(l.id)}"
+              >${content}</a>
+            `:`
+              <div class="bio-link" style="${st}">
+                ${content}
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        ${publicMode?`
+          <div class="mt-7 flex justify-center gap-3">
+            <button class="bio-link"
+              style="border:1px solid currentColor;border-radius:18px;min-height:40px"
+              data-action="share:${esc(p.username)}"
+            >
+              ${icon('share-2')} แชร์
+            </button>
+
+            <button class="bio-link"
+              style="border:1px solid currentColor;border-radius:18px;min-height:40px"
+              data-action="qr:${esc(p.username)}"
+            >
+              ${icon('qr-code')}
+            </button>
+          </div>
+
+          <div class="profile-footer">
+            <a href="/">สร้างเว็บฟรีด้วย MyLink</a>
+            <button data-action="report:${esc(p.username)}">
+              รายงานเว็บไซต์
+            </button>
+          </div>
+        `:''}
+      </div>
+    </div>
+  `;
+}
+
+/* ========================================
+   LANDING PAGE
+======================================== */
+
+function landing() {
+  const s = S.config.settings;
+
+  show(nav()+`
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="eyebrow">
+              ${icon('sparkles')} FREE LINK IN BIO BUILDER
+            </div>
+
+            <h1 class="mt-5">
+              ${esc(s.headline||BRAND.headline)}
+            </h1>
+
+            <p class="muted text-lg mt-5 max-w-lg">
+              สร้างพื้นที่เล็ก ๆ ที่เป็นตัวคุณ
+              รวมร้านค้า โซเชียล และทุกลิงก์สำคัญไว้ในเว็บไซต์เดียว
+              ปรับแต่งได้ฟรี ไม่ต้องเขียนโค้ด
+            </p>
+
+            ${s.announcement?`
+              <div class="card mt-4">${esc(s.announcement)}</div>
+            `:''}
+
+            <div class="card mt-6 flex items-center gap-2 p-3">
+              <span class="muted hide-mobile">
+                ${esc(location.host)}/
+              </span>
+
+              <input
+                id="landing-name"
+                placeholder="yourname"
+                maxlength="30"
+                aria-label="Username ที่ต้องการ"
+              >
+
+              <button class="btn primary" data-action="start">
+                เริ่มสร้าง ${icon('arrow-right')}
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-3 mt-5">
+              ${btn('สร้างเว็บไซต์ฟรี','login','sparkles','primary')}
+              ${btn('ดูธีมทั้งหมด','themes','palette','ghost')}
+            </div>
+
+            <p class="muted text-xs mt-4">
+              ฟรีทุกฟีเจอร์หลัก · หลายเว็บไซต์ต่อบัญชี · ไม่ต้องติดตั้งแอป
+            </p>
+          </div>
+
+          <div class="hero-art">
+            <div class="phone">${profile(DEMO)}</div>
+            <div class="card absolute bottom-6 right-0 hidden md:block p-3">
+              <span class="eyebrow">
+                ${icon('check-circle-2')} Live Preview
+              </span>
+              <p class="text-xs muted mt-2">
+                แต่งได้ในแบบของคุณ
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="themes" class="section">
+        <div class="wrap">
+          <div class="eyebrow">
+            ${icon('palette')} MADE FOR YOU
+          </div>
+
+          <h2 class="mt-3 mb-2">เลือกสไตล์ที่ใช่</h2>
+          <p class="muted mb-6">
+            ธีมพร้อมใช้ ปรับสีและรูปภาพได้ตามใจ
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+            ${themeCards(S.config.themes,'','landingTheme')
+              || empty('ธีมจะปรากฏหลังเชื่อมต่อระบบ')}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap grid sm:grid-cols-3 gap-4">
+          ${[
+            ['layout-template','สร้างง่าย','ตั้งชื่อ เลือกธีม แล้วแชร์ URL ได้ทันที'],
+            ['image','อัปโหลดรูปเอง','เลือกรูปจากมือถือ ไม่ต้องแปลงลิงก์'],
+            ['chart-no-axes-combined','รู้จักผู้ชม','ดูสถิติการเข้าชมและคลิกแต่ละลิงก์']
+          ].map(x=>`
+            <div class="card">
+              <div class="eyebrow">${icon(x[0])}</div>
+              <h3 class="mt-3">${x[1]}</h3>
+              <p class="muted mt-2">${x[2]}</p>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap max-w-3xl">
+          <h2 class="mb-5">คำถามที่พบบ่อย</h2>
+
+          ${[
+            ['ฟรีจริงไหม?','ระบบหลักไม่มีค่าบริการ มีโควตาต่อบัญชีเพื่อให้ทุกคนใช้งานร่วมกันได้'],
+            ['ต้อง Deploy ทุกครั้งหรือไม่?','ไม่ต้อง ระบบอ่านข้อมูลโปรไฟล์จากฐานข้อมูลกลาง เมื่อบันทึกแล้ว URL เดิมจะแสดงข้อมูลใหม่'],
+            ['สร้างหลายเว็บไซต์ได้หรือไม่?','ได้ ตามโควตาที่ผู้ดูแลกำหนด'],
+            ['ใช้รูปจากเครื่องได้ไหม?','ได้ เลือกรูปจากเครื่อง ระบบย่อและบันทึกไฟล์ลง Drive ให้']
+          ].map(x=>`
+            <details>
+              <summary>${x[0]}</summary>
+              <p class="muted mt-2">${x[1]}</p>
+            </details>
+          `).join('')}
+        </div>
+      </section>
+    </main>
+  `+footer());
+}
+
+function legal(type) {
+  const privacy = type==='privacy';
+
+  show(nav()+`
+    <main class="wrap section">
+      <div class="card max-w-3xl mx-auto">
+        <h2>
+          ${privacy?'นโยบายความเป็นส่วนตัว':'ข้อกำหนดการใช้งาน'}
+        </h2>
+
+        <div class="space-y-4 mt-5">
+          ${privacy?`
+            <p>เราเก็บข้อมูลบัญชี Google ที่จำเป็น ได้แก่ ID ชื่อ อีเมล รูปโปรไฟล์ ข้อมูลเว็บไซต์ ลิงก์ และรูปที่คุณอัปโหลด เพื่อให้บริการสร้างเว็บไซต์และตรวจสอบสิทธิ์</p>
+            <p>ข้อมูลโปรไฟล์ที่เผยแพร่จะเปิดให้บุคคลทั่วไปเข้าชมได้ ระบบใช้รหัสเบราว์เซอร์เพื่อลดการนับซ้ำและบันทึกสถิติใน Google Sheets</p>
+            <p>ข้อมูลและไฟล์จัดเก็บในบริการ Google และหน้าเว็บให้บริการผ่าน Vercel คุณสามารถลบเว็บไซต์หรือขอให้ผู้ดูแลลบบัญชีได้ผ่านช่องทางติดต่อ</p>
+          `:`
+            <p>ผู้ใช้ต้องเป็นเจ้าของเนื้อหาหรือมีสิทธิ์เผยแพร่ ห้ามใช้เพื่อหลอกลวง ฟิชชิง ละเมิดสิทธิ์ หรือเผยแพร่เนื้อหาผิดกฎหมาย</p>
+            <p>ผู้ดูแลอาจระงับเว็บไซต์หรือบัญชีที่ผิดกฎ บริการมีข้อจำกัดจากโควตาของผู้ให้บริการและไม่ได้รับประกันความพร้อมใช้งานตลอดเวลา</p>
+          `}
+          <p class="muted">
+            ติดต่อผู้ดูแลผ่านช่องทางที่แสดงในหน้าแรก
+          </p>
+        </div>
+      </div>
+    </main>
+  `+footer());
+}
+
+/* ========================================
+   GOOGLE LOGIN WITH PKCE
+======================================== */
+
+async function googleLogin() {
+  const c = S.config;
+
+  if (
+    !c.clientId ||
+    c.redirect !== location.origin+'/oauth-callback'
+  ) {
+    throw Error('ตั้งค่า GOOGLE_CLIENT_ID และ REDIRECT_URI ให้ตรงโดเมนนี้ก่อน');
+  }
+
+  const rand = () => Array.from(
+    crypto.getRandomValues(new Uint8Array(32)),
+    x=>x.toString(16).padStart(2,'0')
+  ).join('');
+
+  const state = rand();
+  const verifier = rand();
+
+  const digest = await crypto.subtle.digest(
+    'SHA-256',new TextEncoder().encode(verifier)
+  );
+
+  const challenge = btoa(
+    String.fromCharCode(...new Uint8Array(digest))
+  ).replace(/\+/g,'-')
+   .replace(/\//g,'_')
+   .replace(/=+$/,'');
+
+  sessionStorage.setItem('sni-oauth',JSON.stringify({
+    state,
+    verifier,
+    at:Date.now()
+  }));
+
+  location.href =
+    'https://accounts.google.com/o/oauth2/v2/auth?'+
+    new URLSearchParams({
+      client_id:c.clientId,
+      redirect_uri:c.redirect,
+      response_type:'code',
+      scope:'openid email profile',
+      state,
+      code_challenge:challenge,
+      code_challenge_method:'S256',
+      prompt:'select_account'
+    });
+}
+
+async function finishLogin() {
+  const q = window.oauthReturn || {};
+
+  const saved = JSON.parse(
+    sessionStorage.getItem('sni-oauth') || 'null'
+  );
+
+  sessionStorage.removeItem('sni-oauth');
+
+  if (
+    !saved ||
+    q.state!==saved.state ||
+    Date.now()-saved.at>600000 ||
+    !q.code
+  ) {
+    throw Error('การเข้าสู่ระบบถูกยกเลิกหรือหมดอายุ');
+  }
+
+  const data = await api('login',{
+    code:q.code,
+    verifier:saved.verifier
+  },false);
+
+  S.token = data.token;
+  S.user = data.user;
+
+  sessionStorage.setItem('sni-session',S.token);
+
+  history.replaceState({},'','/dashboard');
+}
+  /* ========================================
+   MEMBER DASHBOARD
+======================================== */
+
+function shell(content,active='dashboard') {
+  const u = S.user || {};
+
+  show(nav()+`
+    <div class="wrap layout">
+
+      <aside class="sidebar">
+
+        <div class="card hide-mobile mb-2 p-3 flex gap-2 items-center">
+          <div class="page-badge">
+            ${safeUrl(u.picture)?`
+              <img class="w-10 h-10 rounded-full"
+                src="${esc(safeUrl(u.picture))}" alt="">
+            `:icon('user-round')}
+          </div>
+
+          <div class="min-w-0">
+            <div class="font-bold truncate">
+              ${esc(u.name)}
+            </div>
+
+            <div class="text-xs muted">
+              ${u.role==='admin'?'Administrator':'Free member'}
+            </div>
+          </div>
+        </div>
+
+        ${[
+          ['dashboard','layout-dashboard','เว็บไซต์ของฉัน'],
+          ['analytics','chart-column','สถิติ'],
+          ...(u.role==='admin'
+            ? [['admin','shield-check','แอดมิน']]
+            : []),
+          ['logout','log-out','ออกจากระบบ']
+        ].map(([a,i,t])=>`
+          <button
+            class="side ${a===active?'active':''}"
+            data-action="${a}"
+          >
+            ${icon(i)}${t}
+          </button>
+        `).join('')}
+
+      </aside>
+
+      <main class="min-w-0">
+        ${content}
+      </main>
+
+    </div>
+  `);
+}
+
+function stat(title,n,ico) {
+  return `
+    <div class="card stat">
+      <div class="stat-icon">${icon(ico)}</div>
+      <span class="muted text-xs">${esc(title)}</span>
+      <strong>${number(n)}</strong>
+    </div>
+  `;
+}
+
+async function refreshDash() {
+  const d = await api('dashboard');
+  S.dash = d;
+  S.user = d.user;
+  return d;
+}
+
+function dashView() {
+  const d = S.dash;
+  const s = S.config.settings;
+
+  const pending =
+    sessionStorage.getItem('sni-wanted') || '';
+
+  shell(`
+    <div class="flex justify-between flex-wrap items-center gap-3 mb-5">
+
+      <div>
+        <div class="eyebrow">
+          ${icon('sparkles')} MY WORKSPACE
+        </div>
+
+        <h2 class="mt-2">
+          สวัสดี ${esc(d.user.name)}
+        </h2>
+
+        <p class="muted">
+          จัดการเว็บไซต์ทั้งหมดของคุณได้ที่นี่
+        </p>
+      </div>
+
+      ${btn('สร้างเว็บไซต์ใหม่','create','plus','primary')}
+
+    </div>
+
+    <div class="grid grid-cols-3 gap-3 mb-6">
+      ${stat('เว็บไซต์',d.pages.length,'layout-template')}
+      ${stat('ยอดเข้าชม',d.total.views,'eye')}
+      ${stat('ยอดคลิก',d.total.clicks,'mouse-pointer-click')}
+    </div>
+
+    <div class="card">
+
+      <div class="flex justify-between items-center mb-4">
+        <h3>เว็บไซต์ของฉัน</h3>
+        <span class="chip">
+          ${d.pages.length}/${s.maxPages} เว็บไซต์
+        </span>
+      </div>
+
+      <div class="grid gap-3">
+
+        ${d.pages.map(p=>`
+          <div class="page-row border rounded-2xl p-3"
+            style="border-color:var(--line)"
+          >
+            <div class="page-badge"
+              style="background:${color(p.design.bg)};
+                color:${color(p.design.text,'#444444')}"
+            >
+              ${icon('link')}
+            </div>
+
+            <div class="flex-1 min-w-[130px]">
+
+              <div class="font-bold break-all">
+                ${esc(p.name)}
+
+                <span class="chip">
+                  ${p.blocked?'ถูกระงับ':
+                    p.published?'เผยแพร่':'ส่วนตัว'}
+                </span>
+              </div>
+
+              <div class="muted text-xs break-all">
+                /${esc(p.username)}
+                · ${number(p.stats.views)} views
+                · ${number(p.stats.clicks)} clicks
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1">
+              ${btn('แก้ไข','edit:'+p.id,'pencil','small')}
+              ${btn('ดู','open:'+p.username,'external-link','ghost small')}
+              ${btn('URL','copy:'+p.username,'copy','ghost small')}
+              ${btn('','delete:'+p.id,'trash-2','danger small')}
+            </div>
+          </div>
+        `).join('') || empty('ยังไม่มีเว็บไซต์ สร้างเว็บไซต์แรกได้เลย')}
+
+      </div>
+    </div>
+  `,'dashboard');
+
+  if (pending) {
+    sessionStorage.removeItem('sni-wanted');
+    createModal(pending);
+  }
+}
+
+/* ========================================
+   CREATE WEBSITE
+======================================== */
+
+let createTheme = '';
+let checkTimer = 0;
+let checkSeq = 0;
+
+function createModal(initial='') {
+  createTheme =
+    S.config.settings.defaultTheme ||
+    S.config.themes[0]?.id || '';
+
+  modal('สร้างเว็บไซต์ใหม่',`
+
+    ${field('ชื่อเว็บไซต์',
+      inp('new-name','','text','maxlength="100"')
+    )}
+
+    ${field('Username สำหรับ URL',
+      inp(
+        'new-user',
+        initial,
+        'text',
+        'maxlength="30" autocomplete="off" autocapitalize="off"'
+      )
+    )}
+
+    <p id="check-msg" class="muted text-xs break-all">
+      ${esc(location.origin)}/username
+    </p>
+
+    <div class="mt-4">
+      <h3>เลือกธีม</h3>
+      <div id="create-themes" class="grid grid-cols-3 gap-2 mt-2">
+        ${themeCards(
+          S.config.themes,
+          createTheme,
+          'createTheme'
+        )}
+      </div>
+    </div>
+
+    <div class="mt-5 flex justify-end">
+      ${btn(
+        'สร้างและเผยแพร่',
+        'create-submit',
+        'plus',
+        'primary'
+      )}
+    </div>
+
+  `);
+
+  document.getElementById('new-user')
+    .addEventListener('input',checkName);
+
+  if (initial) checkName();
+}
+
+function checkName() {
+  clearTimeout(checkTimer);
+
+  const el = document.getElementById('new-user');
+  const msg = document.getElementById('check-msg');
+
+  if (!el || !msg) return;
+
+  el.value = el.value.toLowerCase()
+    .replace(/[^a-z0-9_-]/g,'');
+
+  const n = el.value;
+  const seq = ++checkSeq;
+
+  msg.textContent = location.origin+'/'+n;
+
+  if (!/^[a-z0-9][a-z0-9_-]{2,29}$/.test(n)) {
+    return;
+  }
+
+  checkTimer = setTimeout(async()=>{
+    try {
+      const r = await api('check',{username:n});
+
+      if (
+        seq===checkSeq &&
+        document.getElementById('check-msg')===msg
+      ) {
+        msg.textContent =
+          location.origin+'/'+n+' — '+
+          (r.available?'ใช้งานได้':'ถูกใช้แล้ว');
+      }
+    } catch(e) {
+      if (seq===checkSeq) msg.textContent=e.message;
+    }
+  },450);
+}
+
+/* ========================================
+   WEBSITE EDITOR
+======================================== */
+
+async function openEditor(id) {
+  const r = await api('get',{id});
+
+  S.edit = {
+    ...r.page,
+    links:r.links,
+    imageData:{},
+    uploads:{}
+  };
+
+  S.tab = 'profile';
+  S.dirty = false;
+  S.preview = 'mobile';
+
+  editorView();
+
+  const e = S.edit;
+
+  await Promise.all(
+    Object.keys(e.images||{})
+      .filter(k=>e.images[k])
+      .map(async k=>{
+        try {
+          const data = await api('image',{
+            id,
+            slot:k
+          });
+
+          if (
+            S.edit===e &&
+            !Object.hasOwn(e.uploads,k)
+          ) {
+            e.imageData[k] = data;
+
+            updatePreview();
+
+            if (
+              S.tab==='profile' ||
+              S.tab==='design'
+            ) {
+              updateThumb(k);
+            }
+          }
+        } catch(err) {
+          toast(err.message,true);
+        }
+      })
+  );
+}
+
+function updateThumb(k) {
+  const el = document.getElementById('thumb-'+k);
+
+  if (el) {
+    const im = safeImage(S.edit.imageData[k]);
+
+    el.innerHTML = im
+      ? `<img class="thumb" src="${esc(im)}" alt="">`
+      : icon('image');
+
+    icons();
+  }
+}
+
+function imageField(k,name) {
+  const im = safeImage(S.edit.imageData[k]);
+
+  return `
+    <div class="image-row">
+
+      <div class="thumb" id="thumb-${k}">
+        ${im
+          ? `<img class="thumb" src="${esc(im)}" alt="">`
+          : icon('image')
+        }
+      </div>
+
+      <div class="flex-1 min-w-[130px]">
+        <p class="font-bold">${esc(name)}</p>
+        <p class="muted text-xs">
+          JPG / PNG / WebP · ย่อรูปอัตโนมัติ
+        </p>
+      </div>
+
+      <label class="btn small">
+        ${icon('upload')} เลือกรูป
+
+        <input
+          type="file"
+          accept="image/jpeg,image/png,image/webp,image/gif"
+          data-upload="${k}"
+          class="hidden"
+        >
+      </label>
+
+      ${btn('ลบ','image-remove:'+k,'trash-2','ghost small')}
+
+    </div>
+  `;
+}
+
+/* ========================================
+   LINK MANAGEMENT
+======================================== */
+
+function linkEdit(l,i) {
+  return `
+    <div class="link-edit" draggable="true" data-idx="${i}">
+
+      <div class="flex items-center justify-between gap-2">
+
+        <div class="flex items-center gap-2 font-bold">
+          ${icon('grip-vertical')} ลิงก์ ${i+1}
+        </div>
+
+        <div class="flex gap-1">
+          ${btn('','link-up:'+i,'chevron-up','ghost small')}
+          ${btn('','link-down:'+i,'chevron-down','ghost small')}
+          ${btn('','link-delete:'+i,'trash-2','danger small')}
+        </div>
+
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-2">
+
+        ${field('ชื่อปุ่ม',`
+          <input
+            data-link="${i}:title"
+            value="${esc(l.title)}"
+            maxlength="90"
+            placeholder="ชื่อปุ่มลิงก์"
+          >
+        `)}
+
+        ${field('URL',`
+          <input
+            data-link="${i}:url"
+            value="${esc(l.url)}"
+            maxlength="600"
+            type="url"
+            placeholder="https://..."
+          >
+        `)}
+
+        ${field('ไอคอน',`
+          <select data-link="${i}:icon">
+            ${opts(ICONS,l.icon)}
+          </select>
+        `)}
+
+        ${field('สีปุ่ม',`
+          <div class="flex gap-2">
+            <input
+              type="color"
+              data-link="${i}:color"
+              value="${color(l.color,S.edit.design.button)}"
+            >
+
+            ${btn(
+              'ตามธีม',
+              'link-reset:'+i,
+              'rotate-ccw',
+              'small ghost'
+            )}
+          </div>
+        `)}
+
+      </div>
+
+      <label class="flex gap-2 items-center">
+        <input
+          type="checkbox"
+          data-link="${i}:enabled"
+          ${l.enabled?'checked':''}
+        >
+        แสดงลิงก์นี้
+      </label>
+
+    </div>
+  `;
+}
+
+function designFields(d,prefix='d') {
+  return `
+    <div class="grid grid-cols-2 gap-3">
+
+      ${[
+        ['bg','พื้นหลัง'],
+        ['text','ข้อความ'],
+        ['button','ปุ่ม'],
+        ['buttonText','ข้อความบนปุ่ม']
+      ].map(([k,t])=>field(t,
+        inp(
+          prefix+'-'+k,
+          color(d[k]),
+          'color',
+          `data-design="${k}"`
+        )
+      )).join('')}
+
+      ${field('ฟอนต์',
+        select(
+          prefix+'-font',
+          [
+            'Noto Sans Thai',
+            'Sarabun',
+            'system-ui',
+            'Georgia',
+            'monospace'
+          ],
+          d.font,
+          'data-design="font"'
+        )
+      )}
+
+      ${field('รูปแบบปุ่ม/พื้นหลัง',
+        select(
+          prefix+'-style',
+          [
+            ['solid','สีทึบ'],
+            ['outline','เส้นขอบ'],
+            ['gradient','ไล่สีพื้นหลัง']
+          ],
+          d.style,
+          'data-design="style"'
+        )
+      )}
+
+      ${field('ตำแหน่งโปรไฟล์',
+        select(
+          prefix+'-position',
+          [
+            ['center','กลาง'],
+            ['left','ซ้าย']
+          ],
+          d.position,
+          'data-design="position"'
+        )
+      )}
+
+      ${field('การจัดวางลิงก์',
+        select(
+          prefix+'-layout',
+          [
+            ['list','รายการ'],
+            ['bento','Bento']
+          ],
+          d.layout,
+          'data-design="layout"'
+        )
+      )}
+
+    </div>
+
+    ${field('ความโค้งของปุ่ม',`
+      <input
+        id="${prefix}-radius"
+        type="range"
+        min="0"
+        max="40"
+        value="${Number(d.radius)||0}"
+        data-design="radius"
+      >
+    `)}
+
+    ${check(prefix+'-shadow',d.shadow,'แสดงเงาปุ่ม')}
+  `;
+}
+
+function editorPanel() {
+  const e = S.edit;
+
+  if (S.tab==='profile') {
+    return `
+
+      <h3>ข้อมูลโปรไฟล์</h3>
+
+      ${imageField('avatar','รูปโปรไฟล์')}
+      ${imageField('cover','ภาพหน้าปก')}
+
+      ${field('ชื่อที่แสดง',
+        inp(
+          'e-name',
+          e.name,
+          'text',
+          'maxlength="100" data-edit="name"'
+        )
+      )}
+
+      ${field('Bio',`
+        <textarea
+          data-edit="bio"
+          maxlength="500"
+          placeholder="เล่าเรื่องของคุณ"
+        >${esc(e.bio)}</textarea>
+      `)}
+
+      ${check(
+        'e-show',
+        e.showProfile,
+        'แสดงชื่อ รูปโปรไฟล์ และ Bio'
+      )}
+
+      <div class="border-t mt-4 pt-4"
+        style="border-color:var(--line)"
+      >
+        <div class="flex justify-between items-center">
+          <h3>โซเชียลมีเดีย</h3>
+          ${btn('เพิ่ม','social-add','plus','small')}
+        </div>
+
+        ${e.socials.map((l,i)=>`
+          <div class="flex gap-2 mt-2 items-center">
+
+            <select
+              data-social="${i}:icon"
+              aria-label="โซเชียล"
+            >
+              ${opts(ICONS,l.icon)}
+            </select>
+
+            <input
+              data-social="${i}:url"
+              type="url"
+              value="${esc(l.url)}"
+              placeholder="https://..."
+              aria-label="URL โซเชียล"
+            >
+
+            ${btn(
+              '',
+              'social-delete:'+i,
+              'trash-2',
+              'danger small'
+            )}
+
+          </div>
+        `).join('')}
+
+      </div>
+
+    `;
+  }
+
+  if (S.tab==='links') {
+    return `
+
+      <div class="flex justify-between items-center mb-3">
+        <div>
+          <h3>ลิงก์ของคุณ</h3>
+          <p class="muted text-xs">
+            ${e.links.length}/${S.config.settings.maxLinks}
+            · ลากหรือใช้ปุ่มขึ้นลง
+          </p>
+        </div>
+
+        ${btn(
+          'เพิ่มลิงก์',
+          'link-add',
+          'plus',
+          'primary small'
+        )}
+      </div>
+
+      <div id="link-list">
+        ${e.links.map(linkEdit).join('')
+          || empty('ยังไม่มีลิงก์ เพิ่มลิงก์แรกได้เลย')}
+      </div>
+
+    `;
+  }
+
+  if (S.tab==='design') {
+    return `
+
+      <h3>ธีมสำเร็จรูป</h3>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 mb-5">
+        ${themeCards(
+          S.config.themes,
+          e.theme,
+          'theme'
+        )}
+      </div>
+
+      <h3>ปรับแต่งสไตล์</h3>
+
+      ${designFields(e.design)}
+
+      ${imageField('background','ภาพพื้นหลัง')}
+
+    `;
+  }
+
+  return `
+
+    <h3>การเผยแพร่เว็บไซต์</h3>
+
+    <p class="muted mt-2 break-all">
+      ${esc(urlFor(e.username))}
+    </p>
+
+    ${check(
+      'e-publish',
+      e.published,
+      'เผยแพร่เว็บไซต์สู่สาธารณะ'
+    )}
+
+    ${e.blocked
+      ? '<p class="text-red-500">เว็บไซต์ถูกระงับโดยแอดมิน</p>'
+      : ''
+    }
+
+    <p class="muted text-xs">
+      กดบันทึกเพื่อให้การตั้งค่ามีผลบน URL เดิมทันที
+    </p>
+
+    <div class="flex flex-wrap gap-2 mt-4">
+      ${btn('เผยแพร่','publish','globe','primary')}
+      ${btn('ปิดเผยแพร่','unpublish','eye-off','ghost')}
+      ${btn('คัดลอก URL','copy:'+e.username,'copy')}
+      ${btn('แชร์','share:'+e.username,'share-2')}
+      ${btn('QR Code','qr:'+e.username,'qr-code')}
+    </div>
+
+  `;
+}
+
+function editorView() {
+  const e = S.edit;
+
+  shell(`
+
+    <div class="flex flex-wrap justify-between items-center gap-3 mb-4">
+
+      <div class="min-w-0">
+        <button data-action="dashboard"
+          class="muted flex items-center gap-1 text-xs mb-2"
+        >
+          ${icon('arrow-left')} กลับ Dashboard
+        </button>
+
+        <h2 class="break-all">${esc(e.name)}</h2>
+
+        <p class="muted text-xs break-all">
+          ${esc(urlFor(e.username))}
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        ${btn(
+          'ดูเว็บจริง',
+          'open:'+e.username,
+          'external-link',
+          'ghost'
+        )}
+        ${btn('บันทึก','save','save','primary')}
+      </div>
+    </div>
+
+    <div class="editor-grid"
+      style="${S.preview==='desktop'
+        ?'grid-template-columns:minmax(0,1fr)':''}"
+    >
+
+      <div>
+        <div class="card mb-4">
+
+          <div class="tabbar">
+            ${[
+              ['profile','user-round','โปรไฟล์'],
+              ['links','link','ลิงก์'],
+              ['design','palette','ธีม'],
+              ['publish','globe','เผยแพร่']
+            ].map(([k,i,t])=>btn(
+              t,
+              'tab:'+k,
+              i,
+              S.tab===k?'active':'ghost'
+            )).join('')}
+          </div>
+
+          <div id="editor-panel">
+            ${editorPanel()}
+          </div>
+
+        </div>
+      </div>
+
+      <div class="preview-sticky"
+        style="${S.preview==='desktop'?'position:static':''}"
+      >
+
+        <div class="flex justify-between items-center mb-3">
+
+          <div class="eyebrow">
+            ${icon('eye')} LIVE PREVIEW
+          </div>
+
+          <div class="flex gap-1">
+            ${btn(
+              '',
+              'preview:mobile',
+              'smartphone',
+              S.preview==='mobile'?'small':'ghost small'
+            )}
+
+            ${btn(
+              '',
+              'preview:desktop',
+              'monitor',
+              S.preview==='desktop'?'small':'ghost small'
+            )}
+          </div>
+
+        </div>
+
+        <div
+          id="preview-box"
+          class="preview-shell ${S.preview==='desktop'?'desktop':''}"
+        >
+          ${profile(e)}
+        </div>
+
+        ${btn(
+          'ขยายตัวอย่าง',
+          'preview-full',
+          'maximize',
+          'ghost small mt-3 w-full'
+        )}
+
+      </div>
+
+    </div>
+
+  `,'dashboard');
+
+  bindEditor();
+}
+
+function updatePreview() {
+  const el = document.getElementById('preview-box');
+
+  if (el && S.edit) {
+    el.innerHTML = profile(S.edit);
+    icons();
+  }
+}
+
+function bindEditor() {
+  const panel = document.getElementById('editor-panel');
+
+  if (!panel) return;
+
+  panel.addEventListener('input',editorInput);
+  panel.addEventListener('change',editorChange);
+
+  let drag = -1;
+
+  panel.addEventListener('dragstart',ev=>{
+    const card = ev.target.closest('[data-idx]');
+
+    if (
+      card &&
+      !['INPUT','SELECT','TEXTAREA'].includes(ev.target.tagName)
+    ) {
+      drag = Number(card.dataset.idx);
+
+      card.classList.add('drag');
+
+      ev.dataTransfer.effectAllowed = 'move';
+
+      ev.dataTransfer.setData(
+        'text/plain',String(drag)
+      );
+    }
+  });
+
+  panel.addEventListener('dragover',ev=>{
+    if (drag>=0 && ev.target.closest('[data-idx]')) {
+      ev.preventDefault();
+    }
+  });
+
+  panel.addEventListener('drop',ev=>{
+    const card = ev.target.closest('[data-idx]');
+
+    if (card && drag>=0) {
+      ev.preventDefault();
+
+      moveLink(drag,Number(card.dataset.idx));
+
+      drag = -1;
+    }
+  });
+
+  panel.addEventListener('dragend',()=>{
+    panel.querySelectorAll('.drag').forEach(
+      x=>x.classList.remove('drag')
+    );
+    drag = -1;
+  });
+}
+
+function editorInput(ev) {
+  const x = ev.target;
+  const e = S.edit;
+
+  if (!e) return;
+
+  const data = x.dataset;
+
+  if (data.edit) {
+    e[data.edit] = x.value;
+
+  } else if (data.link) {
+    const [i,k] = data.link.split(':');
+
+    e.links[i][k] =
+      x.type==='checkbox'?x.checked:x.value;
+
+  } else if (data.social) {
+    const [i,k] = data.social.split(':');
+
+    e.socials[i][k] = x.value;
+
+  } else if (data.design) {
+    e.design[data.design] =
+      x.type==='range'?Number(x.value):x.value;
+
+  } else if (x.id==='e-show') {
+    e.showProfile = x.checked;
+
+  } else if (x.id==='d-shadow') {
+    e.design.shadow = x.checked;
+
+  } else if (x.id==='e-publish') {
+    e.published = x.checked;
+
+  } else {
+    return;
+  }
+
+  S.dirty = true;
+
+  updatePreview();
+}
+
+async function editorChange(ev) {
+  if (
+    ev.target.dataset.upload &&
+    ev.target.files[0]
+  ) {
+    const e = S.edit;
+    const k = ev.target.dataset.upload;
+
+    try {
+      const result = await compress(ev.target.files[0]);
+
+      if (S.edit!==e) return;
+
+      e.imageData[k] = result;
+      e.uploads[k] = result;
+
+      S.dirty = true;
+
+      updateThumb(k);
+      updatePreview();
+
+      toast('เลือกรูปแล้ว กดบันทึกเพื่ออัปโหลด');
+
+    } catch(err) {
+      toast(err.message,true);
+    }
+
+  } else {
+    editorInput(ev);
+  }
+}
+
+/* ========================================
+   IMAGE UPLOAD & COMPRESSION
+======================================== */
+
+async function compress(file) {
+  if (
+    file.size>20*1024*1024 ||
+    ![
+      'image/jpeg',
+      'image/png',
+      'image/webp',
+      'image/gif'
+    ].includes(file.type)
+  ) {
+    throw Error('เลือกภาพ JPG, PNG, WebP หรือ GIF ไม่เกิน 20 MB');
+  }
+
+  const obj = URL.createObjectURL(file);
+
+  try {
+    const im = new Image();
+    im.src = obj;
+
+    await im.decode();
+
+    let w = im.width;
+    let h = im.height;
+
+    if (!w || !h || w*h>50000000) {
+      throw Error('ขนาดภาพใหญ่เกินกำหนด');
+    }
+
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+
+    let scale = Math.min(
+      1,1200/Math.max(w,h)
+    );
+
+    for (let i=0;i<5;i++) {
+      canvas.width = Math.max(
+        1,Math.round(w*scale)
+      );
+
+      canvas.height = Math.max(
+        1,Math.round(h*scale)
+      );
+
+      ctx.clearRect(
+        0,0,canvas.width,canvas.height
+      );
+
+      ctx.drawImage(
+        im,0,0,canvas.width,canvas.height
+      );
+
+      const out = canvas.toDataURL(
+        'image/webp',.8-i*.09
+      );
+
+      if (
+        /^data:image\/(webp|png|jpeg);base64,/.test(out)
+        && out.length<680000
+      ) {
+        return out;
+      }
+
+      scale *= .72;
+    }
+
+    throw Error('ไม่สามารถย่อภาพให้ต่ำกว่า 500 KB ได้');
+
+  } finally {
+    URL.revokeObjectURL(obj);
+  }
+}
+
+function moveLink(i,j) {
+  const a = S.edit.links;
+
+  if (
+    j<0 ||
+    j>=a.length ||
+    i===j
+  ) return;
+
+  a.splice(j,0,a.splice(i,1)[0]);
+
+  S.dirty = true;
+  editorView();
+}
+
+/* ========================================
+   SAVE & PUBLISH
+======================================== */
+
+async function saveEdit(publish) {
+  const e = S.edit;
+
+  if (typeof publish==='boolean') {
+    e.published = publish;
+  }
+
+  if (!e.name.trim()) {
+    throw Error('กรุณากรอกชื่อโปรไฟล์');
+  }
+
+  for (const l of e.links) {
+    if (!l.title.trim() || !safeUrl(l.url)) {
+      throw Error('ตรวจสอบชื่อและ URL ของทุกลิงก์');
+    }
+  }
+
+  for (const l of e.socials) {
+    if (l.url && !safeUrl(l.url)) {
+      throw Error('URL โซเชียลไม่ถูกต้อง');
+    }
+  }
+
+  const {
+    id,version,name,bio,showProfile,
+    socials,design,links,uploads,published,theme
+  } = e;
+
+  const r = await api('save',{
+    id,
+    version,
+    name,
+    bio,
+    showProfile,
+    socials,
+    design,
+    links,
+    uploads,
+    published,
+    theme
+  });
+
+  if (S.edit!==e) return;
+
+  Object.assign(e,r,{uploads:{}});
+
+  S.dirty = false;
+
+  toast(
+    published
+      ?'บันทึกและเผยแพร่แล้ว'
+      :'บันทึกแล้ว เว็บไซต์เป็นส่วนตัว'
+  );
+
+  editorView();
+}
+
+/* ========================================
+   PUBLIC WEBSITE & TRACKING
+======================================== */
+
+function visitor() {
+  let v = localStorage.getItem('sni-visitor');
+
+  if (!v) {
+    v = crypto.randomUUID();
+    localStorage.setItem('sni-visitor',v);
+  }
+
+  return v;
+}
+
+function track(username,link='') {
+  try {
+    const v = visitor();
+
+    api('track',{
+      username,
+      link,
+      visitor:v
+    },false).catch(()=>{});
+
+  } catch {}
+}
+
+async function publicView(name,seq) {
+  try {
+    const p = await api('public',{
+      username:name
+    },false);
+
+    if (seq!==S.route) return;
+
+    document.title = p.name+' | SNI sindy MyLink';
+
+    document.querySelector(
+      'meta[name=description]'
+    ).content = p.bio || 'เว็บไซต์รวมลิงก์ของ '+p.name;
+
+    document.querySelector(
+      'meta[property="og:title"]'
+    ).content = p.name;
+
+    document.querySelector(
+      'meta[property="og:description"]'
+    ).content = p.bio || 'รวมทุกลิงก์ของ '+p.name;
+
+    p.imageData = {};
+    S.public = p;
+
+    show(`
+      <main class="public-screen" id="public-content">
+        ${profile(p,'public')}
+      </main>
+    `);
+
+    track(name);
+
+    await Promise.all(
+      p.images.map(async k=>{
+        try {
+          const img = await api('publicImage',{
+            username:name,
+            slot:k
+          },false);
+
+          if (seq===S.route) {
+            p.imageData[k] = img;
+
+            const el = document.getElementById(
+              'public-content'
+            );
+
+            if (el) {
+              el.innerHTML = profile(p,'public');
+              icons();
+            }
+          }
+        } catch {}
+      })
+    );
+
+  } catch(e) {
+    if (seq!==S.route) return;
+
+    const missing = e.code==='NOT_FOUND'
+      || e.code==='USERNAME';
+
+    errorPage(
+      missing?'ไม่พบเว็บไซต์':'ไม่สามารถโหลดเว็บไซต์',
+      e.message,
+      missing
+    );
+  }
+}
+
+function errorPage(title,message,notFound=false) {
+  show(nav()+`
+
+    <main class="wrap section">
+      <div class="card max-w-lg mx-auto text-center">
+
+        <div class="eyebrow">
+          ${icon('alert-circle')}
+          ${notFound?'404':'SERVICE STATUS'}
+        </div>
+
+        <h2 class="mt-4">${esc(title)}</h2>
+
+        <p class="muted my-4">
+          ${esc(message)}
+        </p>
+
+        <div class="flex justify-center gap-2">
+          ${btn('กลับหน้าแรก','home','home','primary')}
+          ${btn('ลองใหม่','retry','refresh-cw','ghost')}
+        </div>
+
+      </div>
+    </main>
+
+  `+footer());
+}
+
+/* ========================================
+   ANALYTICS
+======================================== */
+
+async function analyticsView() {
+  const pages = S.dash.pages;
+
+  shell(`
+
+    <div class="flex justify-between items-center flex-wrap gap-3 mb-5">
+
+      <div>
+        <h2>Analytics</h2>
+        <p class="muted">วิเคราะห์ยอดเข้าชมและคลิก</p>
+      </div>
+
+      <div class="flex gap-2">
+
+        ${select(
+          'stat-page',
+          [
+            ['','ทุกเว็บไซต์'],
+            ...pages.map(p=>[p.id,p.name])
+          ],
+          ''
+        )}
+
+        ${select(
+          'stat-days',
+          [
+            ['7','7 วัน'],
+            ['30','30 วัน'],
+            ['90','90 วัน']
+          ],
+          '30'
+        )}
+
+      </div>
+
+    </div>
+
+    <div id="stats-content">
+      ${loading()}
+    </div>
+
+  `,'analytics');
+
+  document.getElementById('stat-page')
+    .addEventListener('change',loadStats);
+
+  document.getElementById('stat-days')
+    .addEventListener('change',loadStats);
+
+  await loadStats();
+}
+
+let statsSeq = 0;
+
+async function loadStats() {
+  const seq = ++statsSeq;
+
+  const el = document.getElementById('stats-content');
+
+  if (!el) return;
+
+  el.innerHTML = loading();
+
+  try {
+    const days = Number(val('stat-days'));
+
+    const r = await api('stats',{
+      id:val('stat-page'),
+      days
+    });
+
+    if (
+      seq!==statsSeq ||
+      document.getElementById('stats-content')!==el
+    ) return;
+
+    const map = {};
+
+    for (let i=days-1;i>=0;i--) {
+      const d = new Date(
+        Date.now()-i*86400000+7*3600000
+      ).toISOString().slice(0,10);
+
+      map[d] = {v:0,c:0};
+    }
+
+    const links = {};
+
+    for (const x of r.rows) {
+      if (!map[x.day]) {
+        map[x.day] = {v:0,c:0};
+      }
+
+      map[x.day][x.link?'c':'v'] += x.count;
+
+      if (x.link) {
+        const k = x.page+':'+x.link;
+
+        links[k] ??= {
+          name:x.title,
+          page:S.dash.pages.find(
+            p=>p.id===x.page
+          )?.name || '',
+          count:0
+        };
+
+        links[k].count += x.count;
+      }
+    }
+
+    const grouped = {};
+
+    for (const [d,n] of Object.entries(map).sort()) {
+      const k = days===90
+        ? d.slice(0,7)
+        : days===30
+          ? String(Math.floor(
+              new Date(d+'T00:00:00Z').getTime()/604800000
+            ))
+          : d;
+
+      grouped[k] ??= {
+        label:d.slice(5),
+        v:0,
+        c:0
+      };
+
+      grouped[k].v += n.v;
+      grouped[k].c += n.c;
+    }
+
+    const values = Object.values(grouped);
+
+    const max = Math.max(
+      1,...values.flatMap(x=>[x.v,x.c])
+    );
+
+    const period = values.reduce(
+      (a,x)=>({
+        v:a.v+x.v,
+        c:a.c+x.c
+      }),
+      {v:0,c:0}
+    );
+
+    el.innerHTML = `
+
+      <div class="grid grid-cols-2 gap-3 mb-4">
+        ${stat('ยอดเข้าชมช่วงที่เลือก',period.v,'eye')}
+        ${stat('ยอดคลิกช่วงที่เลือก',period.c,'mouse-pointer-click')}
+      </div>
+
+      <div class="card mb-4">
+
+        <div class="flex justify-between flex-wrap">
+          <h3>
+            แนวโน้ม${days===90?'รายเดือน':
+              days===30?'รายสัปดาห์':'รายวัน'}
+          </h3>
+
+          <div class="muted text-xs">
+            <span style="color:var(--primary)">●</span> ชม
+            <span style="color:#a78bfa">●</span> คลิก
+          </div>
+        </div>
+
+        <div class="barplot">
+
+          ${values.map(x=>`
+            <div class="bar-group">
+              <div class="bars">
+
+                <div class="bar"
+                  title="เข้าชม ${x.v}"
+                  style="height:${x.v/max*100}%"
+                ></div>
+
+                <div class="bar click"
+                  title="คลิก ${x.c}"
+                  style="height:${x.c/max*100}%"
+                ></div>
+
+              </div>
+
+              <span class="bar-label">
+                ${esc(x.label)}
+              </span>
+            </div>
+          `).join('')}
+
+        </div>
+
+        <p class="muted text-xs">
+          ยอดสะสมทั้งหมด:
+          ${number(r.total.views)} views /
+          ${number(r.total.clicks)} clicks
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3 class="mb-3">คลิกแยกตามลิงก์</h3>
+
+        ${Object.keys(links).length?`
+
+          <div class="table-wrap">
+            <table>
+
+              <thead>
+                <tr>
+                  <th>เว็บไซต์</th>
+                  <th>ลิงก์</th>
+                  <th>คลิก</th>
+                </tr>
+              </thead>
+
+              <tbody>
+
+                ${Object.values(links)
+                  .sort((a,b)=>b.count-a.count)
+                  .map(l=>`
+                    <tr>
+                      <td>${esc(l.page)}</td>
+                      <td>${esc(l.name)}</td>
+                      <td>${number(l.count)}</td>
+                    </tr>
+                  `).join('')}
+
+              </tbody>
+
+            </table>
+          </div>
+
+        `:empty('ยังไม่มีข้อมูลคลิกในช่วงนี้')}
+
+      </div>
+
+    `;
+
+    icons();
+
+  } catch(e) {
+    el.innerHTML = empty(e.message);
+    icons();
+  }
+}
+  /* ========================================
+   ADMIN PANEL
+======================================== */
+
+async function adminView() {
+  S.admin = await api('admin');
+  renderAdmin();
+}
+
+function table(headers,rows) {
+  if (!rows.length) return empty('ไม่มีข้อมูล');
+
+  return `
+    <div class="table-wrap">
+      <table>
+
+        <thead>
+          <tr>
+            ${headers.map(h=>`<th>${esc(h)}</th>`).join('')}
+          </tr>
+        </thead>
+
+        <tbody>
+          ${rows.map(r=>`
+            <tr>
+              ${r.map(x=>`<td>${x}</td>`).join('')}
+            </tr>
+          `).join('')}
+        </tbody>
+
+      </table>
+    </div>
+  `;
+}
+
+function adminPanel() {
+  const a = S.admin;
+  const s = a.settings;
+
+  switch(S.adminTab) {
+
+    /* MEMBERS */
+
+    case 'users':
+
+      return `
+
+        <div class="mb-3">
+          ${inp(
+            'admin-search',
+            '',
+            'search',
+            'placeholder="ค้นหาชื่อหรืออีเมล"'
+          )}
+        </div>
+
+        ${table(
+          ['สมาชิก','สิทธิ์','สถานะ','เว็บไซต์','จัดการ'],
+
+          a.users.map(u=>[
+
+            `<div class="font-bold">${esc(u.name)}</div>
+             <div class="muted text-xs">${esc(u.email)}</div>`,
+
+            esc(u.role),
+
+            u.suspended?'ระงับ':'ปกติ',
+
+            btn(
+              String(a.pages.filter(p=>p.owner===u.id).length),
+              'admin-userpages:'+u.id,
+              'layout-template',
+              'small'
+            ),
+
+            u.id===S.user.id
+              ? 'บัญชีของคุณ'
+              : `
+                <div class="flex gap-1">
+
+                  ${btn(
+                    u.suspended?'ปลดระงับ':'ระงับ',
+                    'admin-suspend:'+u.id,
+                    'shield',
+                    'small'
+                  )}
+
+                  ${btn(
+                    u.role==='admin'?'ลดสิทธิ์':'ตั้งแอดมิน',
+                    'admin-role:'+u.id,
+                    'user-cog',
+                    'ghost small'
+                  )}
+
+                </div>
+              `
+
+          ])
+        )}
+
+      `;
+
+    /* WEBSITES */
+
+    case 'pages':
+
+      return `
+
+        <div class="mb-3">
+          ${inp(
+            'admin-search',
+            '',
+            'search',
+            'placeholder="ค้นหา Username"'
+          )}
+        </div>
+
+        ${table(
+          ['เว็บไซต์','สถานะ','เจ้าของ','จัดการ'],
+
+          a.pages.map(p=>[
+
+            `<div class="font-bold">${esc(p.name)}</div>
+             <span class="muted text-xs">/${esc(p.username)}</span>`,
+
+            p.blocked?'ระงับ':
+              p.published?'เผยแพร่':'ส่วนตัว',
+
+            esc(a.users.find(u=>u.id===p.owner)?.email||''),
+
+            `<div class="flex gap-1">
+
+              ${btn(
+                'ตรวจลิงก์',
+                'admin-page:'+p.id,
+                'search',
+                'small'
+              )}
+
+              ${btn(
+                p.blocked?'ปลดระงับ':'ปิดเผยแพร่',
+                'admin-block:'+p.id,
+                'shield',
+                'ghost small'
+              )}
+
+              ${btn(
+                'ลบ',
+                'admin-delete:'+p.id,
+                'trash-2',
+                'danger small'
+              )}
+
+            </div>`
+
+          ])
+        )}
+
+      `;
+
+    /* THEMES */
+
+    case 'themes':
+
+      return `
+
+        <div class="flex justify-end mb-3">
+          ${btn(
+            'เพิ่มธีม',
+            'admin-theme-new',
+            'plus',
+            'primary'
+          )}
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+
+          ${a.themes.map(t=>`
+
+            <div class="card p-3">
+
+              ${themeCards([t],'','admin-theme')}
+
+              <p class="text-xs muted mt-2">
+                ${t.enabled?'เปิดใช้':'ปิดใช้'}
+                ${s.defaultTheme===t.id?' · ค่าเริ่มต้น':''}
+              </p>
+
+              <div class="flex flex-wrap gap-1 mt-2">
+
+                ${btn(
+                  'แก้ไข',
+                  'admin-theme:'+t.id,
+                  'pencil',
+                  'small'
+                )}
+
+                ${btn(
+                  'ลบ',
+                  'admin-theme-delete:'+t.id,
+                  'trash-2',
+                  'danger small'
+                )}
+
+              </div>
+
+            </div>
+
+          `).join('')}
+
+        </div>
+
+      `;
+
+    /* SYSTEM SETTINGS */
+
+    case 'settings':
+
+      return `
+
+        <div class="grid sm:grid-cols-2 gap-3">
+
+          ${field(
+            'ชื่อแพลตฟอร์ม',
+            inp('set-name',s.name)
+          )}
+
+          ${field(
+            'สีหลัก',
+            inp('set-primary',s.primary,'color')
+          )}
+
+          ${field(
+            'URL โลโก้',
+            inp('set-logo',s.logo,'url')
+          )}
+
+          ${field(
+            'URL พื้นหลัง',
+            inp('set-background',s.background,'url')
+          )}
+
+          ${field(
+            'ข้อความหน้าแรก',
+            inp('set-headline',s.headline)
+          )}
+
+          ${field(
+            'ช่องทางติดต่อ (URL)',
+            inp('set-contact',s.contact,'url')
+          )}
+
+          ${field(
+            'จำนวนเว็บไซต์/บัญชี',
+            inp(
+              'set-maxPages',
+              s.maxPages,
+              'number',
+              'min="1" max="30"'
+            )
+          )}
+
+          ${field(
+            'จำนวนลิงก์/เว็บ',
+            inp(
+              'set-maxLinks',
+              s.maxLinks,
+              'number',
+              'min="1" max="60"'
+            )
+          )}
+
+          ${field(
+            'ธีมเริ่มต้น',
+            select(
+              'set-defaultTheme',
+              a.themes
+                .filter(t=>t.enabled)
+                .map(t=>[t.id,t.name]),
+              s.defaultTheme
+            )
+          )}
+
+        </div>
+
+        ${field('ประกาศ',`
+          <textarea id="set-announcement">
+${esc(s.announcement)}</textarea>
+        `)}
+
+        ${btn(
+          'บันทึกการตั้งค่า',
+          'admin-settings',
+          'save',
+          'primary'
+        )}
+
+      `;
+
+    /* REPORTS */
+
+    case 'reports':
+
+      return table(
+        ['เว็บไซต์','รายงาน','สถานะ','วันที่','จัดการ'],
+
+        a.reports.map(r=>[
+
+          esc(r.username),
+
+          `<div style="white-space:normal;min-width:160px;max-width:350px">
+            ${esc(r.reason)}
+          </div>`,
+
+          esc(r.status),
+
+          esc(r.at.slice(0,10)),
+
+          `<div class="flex gap-1">
+
+            ${btn(
+              'ดำเนินการแล้ว',
+              'admin-report:'+r.id+':resolved',
+              'check',
+              'small'
+            )}
+
+            ${btn(
+              'ปิดรายงาน',
+              'admin-report:'+r.id+':dismissed',
+              'x',
+              'ghost small'
+            )}
+
+          </div>`
+
+        ])
+      );
+
+    /* ADMIN ACTIVITY LOGS */
+
+    case 'logs':
+
+      return table(
+        ['เวลา','ผู้ดำเนินการ','คำสั่ง','เป้าหมาย'],
+
+        a.logs.map(l=>[
+
+          esc(l.at.replace('T',' ').slice(0,19)),
+
+          esc(
+            a.users.find(u=>u.id===l.actor)?.name
+            || l.actor
+          ),
+
+          esc(l.action),
+
+          esc(l.target)
+
+        ])
+      );
+
+    default:
+      return '';
+  }
+}
+
+function renderAdmin() {
+  const a = S.admin;
+
+  shell(`
+
+    <div class="flex justify-between items-center mb-5">
+
+      <div>
+        <h2>Admin Panel</h2>
+        <p class="muted">จัดการแพลตฟอร์ม SNI MyLink</p>
+      </div>
+
+      ${btn('รีเฟรช','admin','refresh-cw','ghost')}
+
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-5">
+
+      ${stat('สมาชิก',a.users.length,'users')}
+
+      ${stat('เว็บไซต์',a.pages.length,'layout-template')}
+
+      ${stat(
+        'เผยแพร่',
+        a.pages.filter(p=>
+          p.published &&
+          !p.blocked &&
+          !a.users.find(u=>u.id===p.owner)?.suspended
+        ).length,
+        'globe'
+      )}
+
+      ${stat('ยอดเข้าชม',a.total.views,'eye')}
+
+      ${stat('ยอดคลิก',a.total.clicks,'mouse-pointer-click')}
+
+    </div>
+
+    <div class="card mb-4">
+
+      <h3>สมาชิกใหม่ล่าสุด</h3>
+
+      <div class="flex flex-wrap gap-2 mt-3">
+
+        ${[...a.users]
+          .sort((x,y)=>y.created.localeCompare(x.created))
+          .slice(0,5)
+          .map(u=>`
+            <span class="chip">
+              ${esc(u.name)} · ${esc(u.created.slice(0,10))}
+            </span>
+          `).join('') || 'ยังไม่มีสมาชิก'
+        }
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <div class="tabbar mb-3">
+
+        ${[
+          ['users','สมาชิก'],
+          ['pages','เว็บไซต์'],
+          ['themes','ธีม'],
+          ['settings','ตั้งค่า'],
+          ['reports','รายงาน'],
+          ['logs','ประวัติ']
+        ].map(([k,t])=>btn(
+          t,
+          'admin-tab:'+k,
+          '',
+          S.adminTab===k?'active':'ghost'
+        )).join('')}
+
+      </div>
+
+      <div id="admin-panel">
+        ${adminPanel()}
+      </div>
+
+    </div>
+
+  `,'admin');
+
+  document.getElementById('admin-search')
+    ?.addEventListener('input',ev=>{
+
+      const q = ev.target.value.toLowerCase();
+
+      document.querySelectorAll('#admin-panel tbody tr')
+        .forEach(r=>{
+          r.hidden = !r.textContent.toLowerCase().includes(q);
+        });
+    });
+}
+
+async function adminWrite(op,data) {
+  await api('adminWrite',{op,...data});
+
+  if (op==='theme' || op==='settings') {
+    setConfig(await api('config',{},false));
+  }
+
+  toast('บันทึกการจัดการแล้ว');
+
+  await adminView();
+}
+
+function adminTheme(id='') {
+  const t = S.admin.themes.find(x=>x.id===id) || {
+    id:'',
+    name:'',
+    enabled:true,
+    design:{
+      ...DEMO.design,
+      font:'Noto Sans Thai'
+    }
+  };
+
+  modal('จัดการธีม',`
+
+    ${field(
+      'ชื่อธีม',
+      inp('theme-name',t.name)
+    )}
+
+    ${designFields(t.design,'at')}
+
+    ${check('theme-enabled',t.enabled,'เปิดใช้งานธีม')}
+
+    <div class="flex justify-end mt-4">
+
+      ${btn(
+        'บันทึก',
+        'admin-theme-save:'+t.id,
+        'save',
+        'primary'
+      )}
+
+    </div>
+
+  `);
+}
+
+function readDesign(prefix) {
+  return {
+    bg:val(prefix+'-bg'),
+    text:val(prefix+'-text'),
+    button:val(prefix+'-button'),
+    buttonText:val(prefix+'-buttonText'),
+    font:val(prefix+'-font'),
+    style:val(prefix+'-style'),
+    position:val(prefix+'-position'),
+    layout:val(prefix+'-layout'),
+    radius:Number(val(prefix+'-radius')),
+    shadow:checked(prefix+'-shadow')
+  };
+}
+
+/* ========================================
+   CLIENT SIDE ROUTING
+======================================== */
+
+async function navigate(path,replace=false) {
+  if (
+    S.dirty &&
+    S.edit &&
+    path!=='/editor' &&
+    !await confirmDialog(
+      'ออกจากตัวแก้ไข?',
+      'การแก้ไขที่ยังไม่ได้บันทึกจะหายไป'
+    )
+  ) {
+    return;
+  }
+
+  S.dirty = false;
+  S.edit = null;
+
+  closeModal();
+
+  if (replace) {
+    history.replaceState({},'',path);
+
+  } else if (location.pathname!==path) {
+    history.pushState({},'',path);
+  }
+
+  await route();
+}
+
+async function route() {
+  const seq = ++S.route;
+
+  S.public = null;
+
+  const path =
+    location.pathname.replace(/\/+$/,'') || '/';
+
+  const internal = [
+    '/',
+    '/dashboard',
+    '/analytics',
+    '/admin',
+    '/privacy',
+    '/terms',
+    '/oauth-callback',
+    '/editor'
+  ];
+
+  if (!internal.includes(path)) {
+    show(loading('กำลังเปิดเว็บไซต์...'));
+
+    const name = path.slice(1);
+
+    if (!/^[a-z0-9][a-z0-9_-]{2,29}$/.test(name)) {
+      errorPage(
+        'ไม่พบเว็บไซต์',
+        'URL ไม่ถูกต้อง',
+        true
+      );
+      return;
+    }
+
+    await publicView(name,seq);
+
+    return;
+  }
+
+  if (path==='/privacy' || path==='/terms') {
+    legal(path.slice(1));
+    return;
+  }
+
+  if (path==='/') {
+    landing();
+    return;
+  }
+
+  if (!S.token) {
+    history.replaceState({},'','/');
+
+    landing();
+
+    toast('กรุณาเข้าสู่ระบบก่อน',true);
+
+    return;
+  }
+
+  show(loading());
+
+  try {
+    await refreshDash();
+
+    if (seq!==S.route) return;
+
+    if (path==='/analytics') {
+      await analyticsView();
+
+    } else if (path==='/admin') {
+
+      if (S.user.role!=='admin') {
+        throw Error('ไม่มีสิทธิ์แอดมิน');
+      }
+
+      await adminView();
+
+    } else {
+
+      if (path==='/editor') {
+        history.replaceState({},'','/dashboard');
+      }
+
+      dashView();
+    }
+
+  } catch(e) {
+
+    if (seq!==S.route) return;
+
+    if (e.code==='AUTH') {
+      history.replaceState({},'','/');
+
+      landing();
+
+      toast(e.message,true);
+
+    } else {
+      errorPage(
+        'โหลดข้อมูลไม่สำเร็จ',
+        e.message
+      );
+    }
+  }
+}
+
+/* ========================================
+   GLOBAL ACTION HANDLER
+======================================== */
+
+async function action(raw) {
+  const [a,...parts] = raw.split(':');
+  const v = parts.join(':');
+
+  switch(a) {
+
+    /* DARK MODE */
+
+    case 'mode':
+
+      S.mode = S.mode==='dark'?'light':'dark';
+
+      document.documentElement.dataset.mode = S.mode;
+
+      localStorage.setItem('sni-mode',S.mode);
+
+      document.querySelector(
+        '[data-action="mode"]'
+      ).innerHTML = icon(
+        S.mode==='dark'?'sun':'moon'
+      );
+
+      icons();
+
+      break;
+
+    /* NAVIGATION */
+
+    case 'home':
+      return navigate('/');
+
+    case 'retry':
+      return init();
+
+    case 'dashboard':
+      return navigate('/dashboard');
+
+    case 'analytics':
+      return navigate('/analytics');
+
+    case 'admin':
+      return navigate('/admin');
+
+    /* AUTHENTICATION */
+
+    case 'login':
+
+      if (S.token) {
+        return navigate('/dashboard');
+      }
+
+      return googleLogin();
+
+    case 'start': {
+      const n = val('landing-name')
+        .trim()
+        .toLowerCase();
+
+      if (n) {
+        sessionStorage.setItem('sni-wanted',n);
+      }
+
+      if (S.token) {
+        return navigate('/dashboard');
+      }
+
+      return googleLogin();
+    }
+
+    case 'themes':
+
+      document.getElementById('themes')
+        ?.scrollIntoView({behavior:'smooth'});
+
+      break;
+
+    case 'landingTheme': {
+      const t = S.config.themes.find(t=>t.id===v);
+
+      if (!t) throw Error('ไม่พบธีม');
+
+      modal(t.name,`
+
+        <div class="preview-shell">
+          ${profile({
+            ...DEMO,
+            design:t.design
+          })}
+        </div>
+
+        <div class="mt-3">
+          ${btn(
+            'เริ่มสร้างฟรี',
+            'login',
+            'sparkles',
+            'primary w-full'
+          )}
+        </div>
+
+      `);
+
+      break;
+    }
+
+    /* MODAL */
+
+    case 'close':
+      closeModal();
+      break;
+
+    case 'confirm': {
+      const f = S.confirm;
+
+      S.confirm = null;
+      M.innerHTML = '';
+
+      f?.(true);
+
+      break;
+    }
+
+    /* LOGOUT */
+
+    case 'logout':
+
+      if (
+        S.dirty &&
+        !await confirmDialog(
+          'ออกจากระบบ',
+          'การแก้ไขที่ยังไม่ได้บันทึกจะหายไป'
+        )
+      ) return;
+
+      try {
+        await api('logout');
+
+      } finally {
+        sessionStorage.removeItem('sni-session');
+
+        S.token = '';
+        S.user = null;
+        S.dash = null;
+        S.edit = null;
+        S.dirty = false;
+
+        await navigate('/');
+      }
+
+      break;
+
+    /* CREATE WEBSITE */
+
+    case 'create':
+
+      createModal();
+
+      break;
+
+    case 'createTheme':
+
+      createTheme = v;
+
+      document.getElementById(
+        'create-themes'
+      ).innerHTML = themeCards(
+        S.config.themes,
+        v,
+        'createTheme'
+      );
+
+      icons();
+
+      break;
+
+    case 'create-submit': {
+
+      const p = await api('create',{
+        name:val('new-name'),
+        username:val('new-user'),
+        theme:createTheme
+      });
+
+      closeModal();
+
+      toast('สร้างเว็บไซต์สำเร็จ');
+
+      history.pushState({},'','/editor');
+
+      await openEditor(p.id);
+
+      break;
+    }
+
+    /* EDIT WEBSITE */
+
+    case 'edit':
+
+      history.pushState({},'','/editor');
+
+      await openEditor(v);
+
+      break;
+
+    case 'open':
+
+      window.open(
+        urlFor(v),
+        '_blank',
+        'noopener,noreferrer'
+      );
+
+      break;
+
+    case 'copy':
+
+      return copy(urlFor(v));
+
+    case 'share':
+
+      return share(urlFor(v));
+
+    case 'qr':
+
+      qr(urlFor(v));
+
+      break;
+
+    case 'qr-download': {
+
+      const c = document.querySelector(
+        '#qrcode canvas'
+      );
+
+      const im = document.querySelector(
+        '#qrcode img'
+      );
+
+      const src = c?.toDataURL('image/png') || im?.src;
+
+      if (src) {
+        const a = document.createElement('a');
+
+        a.href = src;
+        a.download = 'mylink-qr.png';
+
+        a.click();
+      }
+
+      break;
+    }
+
+    /* DELETE WEBSITE */
+
+    case 'delete':
+
+      if (
+        await confirmDialog(
+          'ลบเว็บไซต์',
+          'URL และข้อมูลเว็บไซต์จะถูกลบ ไม่สามารถกู้คืนจากหน้าเว็บได้'
+        )
+      ) {
+
+        await api('delete',{id:v});
+
+        toast('ลบเว็บไซต์แล้ว');
+
+        await refreshDash();
+
+        dashView();
+      }
+
+      break;
+
+    /* EDITOR TABS */
+
+    case 'tab':
+
+      S.tab = v;
+
+      editorView();
+
+      break;
+
+    case 'preview':
+
+      S.preview = v;
+
+      editorView();
+
+      break;
+
+    case 'preview-full':
+
+      modal('ตัวอย่างเว็บไซต์',`
+
+        <div class="preview-shell desktop"
+          style="max-height:70dvh">
+          ${profile(S.edit)}
+        </div>
+
+      `,true);
+
+      break;
+
+    /* THEME SELECTION */
+
+    case 'theme': {
+      const t = S.config.themes.find(t=>t.id===v);
+
+      if (t) {
+        S.edit.design = {...t.design};
+        S.edit.theme = t.id;
+        S.dirty = true;
+
+        editorView();
+      }
+
+      break;
+    }
+
+    /* SOCIAL MEDIA */
+
+    case 'social-add':
+
+      if (S.edit.socials.length>=7) {
+        throw Error('เพิ่มโซเชียลได้สูงสุด 7 รายการ');
+      }
+
+      S.edit.socials.push({
+        icon:'instagram',
+        url:''
+      });
+
+      S.dirty = true;
+
+      editorView();
+
+      break;
+
+    case 'social-delete':
+
+      S.edit.socials.splice(Number(v),1);
+
+      S.dirty = true;
+
+      editorView();
+
+      break;
+
+    /* LINKS */
+
+    case 'link-add':
+
+      if (
+        S.edit.links.length>=S.config.settings.maxLinks
+      ) {
+        throw Error('จำนวนลิงก์เต็มแล้ว');
+      }
+
+      S.edit.links.push({
+        id:crypto.randomUUID(),
+        title:'',
+        url:'',
+        icon:'link',
+        color:'',
+        enabled:true
+      });
+
+      S.dirty = true;
+
+      editorView();
+
+      break;
+
+    case 'link-delete':
+
+      S.edit.links.splice(Number(v),1);
+
+      S.dirty = true;
+
+      editorView();
+
+      break;
+
+    case 'link-reset':
+
+      S.edit.links[Number(v)].color = '';
+
+      S.dirty = true;
+
+      editorView();
+
+      break;
+
+    case 'link-up':
+
+      moveLink(Number(v),Number(v)-1);
+
+      break;
+
+    case 'link-down':
+
+      moveLink(Number(v),Number(v)+1);
+
+      break;
+
+    /* IMAGE MANAGEMENT */
+
+    case 'image-remove':
+
+      S.edit.imageData[v] = '';
+      S.edit.uploads[v] = null;
+
+      S.dirty = true;
+
+      updateThumb(v);
+      updatePreview();
+
+      break;
+
+    /* PUBLISH */
+
+    case 'save':
+      return saveEdit();
+
+    case 'publish':
+      return saveEdit(true);
+
+    case 'unpublish':
+      return saveEdit(false);
+
+    /* REPORT ABUSE */
+
+    case 'report':
+
+      modal('รายงานเว็บไซต์',`
+
+        ${field('เหตุผล',`
+          <textarea
+            id="report-reason"
+            maxlength="500"
+            placeholder="โปรดระบุปัญหา"
+          ></textarea>
+        `)}
+
+        ${btn(
+          'ส่งรายงาน',
+          'report-submit:'+v,
+          'flag',
+          'primary'
+        )}
+
+      `);
+
+      break;
+
+    case 'report-submit':
+
+      await api('report',{
+        username:v,
+        reason:val('report-reason')
+      },false);
+
+      closeModal();
+
+      toast('ส่งรายงานแล้ว');
+
+      break;
+
+    /* ADMIN NAVIGATION */
+
+    case 'admin-tab':
+
+      S.adminTab = v;
+
+      renderAdmin();
+
+      break;
+
+    /* ADMIN MEMBER WEBSITES */
+
+    case 'admin-userpages':
+
+      modal('เว็บไซต์ของสมาชิก',
+
+        S.admin.pages
+          .filter(p=>p.owner===v)
+          .map(p=>`
+
+            <div class="flex gap-2 items-center justify-between py-2">
+
+              <span>
+                ${esc(p.name)} /${esc(p.username)}
+              </span>
+
+              ${btn(
+                'ดู',
+                'admin-page:'+p.id,
+                'search',
+                'small'
+              )}
+
+            </div>
+
+          `).join('') || empty('ไม่มีเว็บไซต์')
+      );
+
+      break;
+
+    /* ADMIN SUSPEND MEMBER */
+
+    case 'admin-suspend': {
+      const u = S.admin.users.find(x=>x.id===v);
+
+      if (!u) throw Error('ไม่พบสมาชิก');
+
+      if (
+        await confirmDialog(
+          'ยืนยันการจัดการบัญชี',
+          u.suspended
+            ?'ปลดระงับบัญชีนี้'
+            :'ระงับบัญชีและซ่อนเว็บไซต์ทั้งหมด'
+        )
+      ) {
+        await adminWrite('user',{
+          id:v,
+          suspended:!u.suspended
+        });
+      }
+
+      break;
+    }
+
+    /* ADMIN CHANGE ROLE */
+
+    case 'admin-role': {
+      const u = S.admin.users.find(x=>x.id===v);
+
+      if (!u) throw Error('ไม่พบสมาชิก');
+
+      if (
+        await confirmDialog(
+          'เปลี่ยนสิทธิ์',
+          `เปลี่ยนสิทธิ์ของ ${u.email} เป็น ${u.role==='admin'?'member':'admin'}`
+        )
+      ) {
+        await adminWrite('user',{
+          id:v,
+          role:u.role==='admin'?'member':'admin'
+        });
+      }
+
+      break;
+    }
+
+    /* ADMIN REVIEW WEBSITE */
+
+    case 'admin-page': {
+
+      const r = await api('adminPage',{id:v});
+
+      modal('ตรวจสอบเว็บไซต์',`
+
+        <h3>
+          ${esc(r.page.name)}
+          /${esc(r.page.username)}
+        </h3>
+
+        <p class="muted text-xs mb-3">
+          ตรวจสอบ URL ด้วยตนเอง —
+          ระบบตรวจรูปแบบ URL ไม่ใช่บริการสแกนมัลแวร์
+        </p>
+
+        ${table(
+          ['ชื่อ','URL','สถานะ'],
+
+          [
+            ...r.links,
+            ...(r.page.socials||[]).map(s=>({
+              title:s.icon,
+              url:s.url,
+              enabled:true
+            }))
+          ].map(l=>[
+
+            esc(l.title),
+
+            `<span style="white-space:normal;overflow-wrap:anywhere">
+              ${esc(l.url)}
+            </span>`,
+
+            safeUrl(l.url)
+              ? (l.enabled?'เปิด':'ซ่อน')
+              : 'URL ผิดรูปแบบ'
+
+          ])
+        )}
+
+      `,true);
+
+      break;
+    }
+
+    /* ADMIN BLOCK WEBSITE */
+
+    case 'admin-block': {
+      const p = S.admin.pages.find(x=>x.id===v);
+
+      if (!p) throw Error('ไม่พบเว็บไซต์');
+
+      if (
+        await confirmDialog(
+          'จัดการเว็บไซต์',
+          p.blocked
+            ?'ปลดระงับ (เจ้าของต้องเผยแพร่ใหม่)'
+            :'ปิดเผยแพร่และระงับเว็บไซต์นี้'
+        )
+      ) {
+        await adminWrite('page',{
+          id:v,
+          unblock:p.blocked
+        });
+      }
+
+      break;
+    }
+
+    /* ADMIN DELETE WEBSITE */
+
+    case 'admin-delete':
+
+      if (
+        await confirmDialog(
+          'ลบเว็บไซต์ผิดกฎ',
+          'ลบเว็บไซต์และรูปภาพของสมาชิกอย่างถาวร'
+        )
+      ) {
+        await adminWrite('page',{
+          id:v,
+          remove:true
+        });
+      }
+
+      break;
+
+    /* ADMIN THEMES */
+
+    case 'admin-theme-new':
+
+      adminTheme();
+
+      break;
+
+    case 'admin-theme':
+
+      adminTheme(v);
+
+      break;
+
+    case 'admin-theme-delete':
+
+      if (
+        await confirmDialog(
+          'ลบธีม',
+          'เว็บไซต์เดิมยังคงรูปแบบที่บันทึกไว้'
+        )
+      ) {
+        await adminWrite('theme',{
+          id:v,
+          remove:true
+        });
+      }
+
+      break;
+
+    case 'admin-theme-save': {
+
+      const d = {
+        id:v,
+        name:val('theme-name'),
+        enabled:checked('theme-enabled'),
+        design:readDesign('at')
+      };
+
+      closeModal();
+
+      await adminWrite('theme',d);
+
+      break;
+    }
+
+    /* ADMIN SETTINGS */
+
+    case 'admin-settings': {
+      const data = {};
+
+      for (const k of [
+        'name',
+        'primary',
+        'logo',
+        'background',
+        'headline',
+        'contact',
+        'maxPages',
+        'maxLinks',
+        'defaultTheme',
+        'announcement'
+      ]) {
+        data[k] = val('set-'+k);
+      }
+
+      await adminWrite('settings',data);
+
+      break;
+    }
+
+    /* ADMIN REPORTS */
+
+    case 'admin-report': {
+      const [id,status] = parts;
+
+      await adminWrite('report',{
+        id,
+        status
+      });
+
+      break;
+    }
+
+    default:
+      throw Error('คำสั่งไม่ถูกต้อง');
+  }
+}
+
+/* ========================================
+   GLOBAL EVENT LISTENERS
+======================================== */
+
+let busy = false;
+
+document.addEventListener('click',async ev=>{
+
+  /* Public link click counter */
+
+  const t = ev.target.closest('[data-track]');
+
+  if (t && S.public) {
+    track(
+      S.public.username,
+      t.dataset.track
+    );
+  }
+
+  /* Navigation */
+
+  const navEl = ev.target.closest('[data-nav]');
+
+  if (
+    navEl &&
+    !ev.ctrlKey &&
+    !ev.metaKey &&
+    !ev.shiftKey
+  ) {
+
+    ev.preventDefault();
+
+    if (!busy) {
+      busy = true;
+
+      try {
+        await navigate(navEl.dataset.nav);
+
+      } catch(e) {
+        toast(e.message,true);
+
+      } finally {
+        busy = false;
+      }
+    }
+
+    return;
+  }
+
+  /* Buttons */
+
+  const el = ev.target.closest('[data-action]');
+
+  if (!el) return;
+
+  ev.preventDefault();
+
+  const raw = el.dataset.action;
+
+  if (['confirm','close'].includes(raw)) {
+    await action(raw);
+    return;
+  }
+
+  if (busy) return;
+
+  busy = true;
+  el.disabled = true;
+
+  try {
+
+    await action(raw);
+
+  } catch(e) {
+
+    toast(e.message,true);
+
+    if (e.code==='AUTH') {
+      S.dirty = false;
+      S.edit = null;
+
+      await navigate('/',true);
+    }
+
+  } finally {
+
+    busy = false;
+    el.disabled = false;
+
+  }
+});
+
+document.addEventListener('keydown',e=>{
+  if (e.key==='Escape' && M.innerHTML) {
+    closeModal();
+  }
+});
+
+window.addEventListener('popstate',()=>{
+
+  if (
+    S.dirty &&
+    !window.confirm('ออกจากหน้าโดยไม่บันทึก?')
+  ) {
+    history.pushState({},'','/editor');
+    return;
+  }
+
+  S.dirty = false;
+  S.edit = null;
+
+  route();
+});
+
+window.addEventListener('beforeunload',e=>{
+  if (S.dirty) {
+    e.preventDefault();
+    e.returnValue = '';
+  }
+});
+
+/* ========================================
+   APPLICATION INITIALIZATION
+======================================== */
+
+async function init() {
+  const path = location.pathname;
+
+  const isPublic = ![
+    '/',
+    '/dashboard',
+    '/analytics',
+    '/admin',
+    '/privacy',
+    '/terms',
+    '/oauth-callback',
+    '/editor',
+    ''
+  ].includes(
+    path.replace(/\/+$/,'') || '/'
+  );
+
+  if (isPublic) {
+    await route();
+    return;
+  }
+
+  try {
+
+    setConfig(
+      await api('config',{},false)
+    );
+
+    if (path==='/oauth-callback') {
+
+      show(
+        loading('กำลังตรวจสอบบัญชี Google...')
+      );
+
+      await finishLogin();
+    }
+
+    if (S.token && location.pathname==='/') {
+
+      try {
+        await refreshDash();
+
+      } catch(e) {
+        if (e.code!=='AUTH') {
+          toast(e.message,true);
+        }
+      }
+    }
+
+    await route();
+
+  } catch(e) {
+
+    if (path==='/oauth-callback') {
+      history.replaceState({},'','/');
+    }
+
+    errorPage(
+      'ยังเชื่อมต่อระบบไม่ได้',
+      e.message
+    );
+  }
+}
+
+init();
+
+</script>
+</body>
+</html>
