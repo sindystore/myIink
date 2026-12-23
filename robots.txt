@@ -1,5 +1,9 @@
-
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /editor
+Disallow: /analytics
+Disallow: /oauth-callback
 
 Sitemap: https://myiing-sindy.vercel.app/sitemap.xml
